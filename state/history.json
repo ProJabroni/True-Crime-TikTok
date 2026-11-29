@@ -464,5 +464,15 @@
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-28-shondor-birns.mp4",
     "buffer_post": "6b0a395deab081a3f516dd46",
     "ai_label": true
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Two Men, Four crimes",
+    "wikipedia": "https://en.wikipedia.org/wiki/Girvies_Davis_and_Richard_Holman",
+    "seconds": 70.3,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-29-girvies-davis-and-richard-holman.mp4",
+    "buffer_post": "6b0b76945e276ead9fe8f2eb",
+    "ai_label": true
   }
 ]

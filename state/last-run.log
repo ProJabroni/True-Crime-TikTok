@@ -32,42 +32,48 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Looking in Category:Unsolved murders in the United States
-  577 unused articles
-Trying: Keddie murders
-  case involves sexual violence or child victims (Category:Child murder in California), skipping
-Trying: Wyatt Outlaw
-  not the right kind of case (Category:African-American military personnel of the American Civil War), skipping
-Trying: Shondor Birns
-  script written by gemini-3.8-flash
-  7 scenes, 121 words, first half is missing the place
-  asking for a rewrite
+Looking in Category:American serial killers
+  813 unused articles
+Trying: Carl Eugene Watts
+  case involves sexual violence or child victims (Category:American rapists), skipping
+Trying: Larry and Danny Ranes
+  case involves sexual violence or child victims (sexual violence in the article), skipping
+Trying: Dorothea Puente
   Gemini gemini-3.8-flash busy (503), retrying
   Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
   script written by gemini-3.6-flash
-  7 scenes, 117 words, first half is missing the place
+  8 scenes, 132 words, first half is missing the place
   asking for a rewrite
   Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
   script written by gemini-3.6-flash
-  7 scenes, 122 words, first half is missing the place
+  skipped by writer: The article mentions sexual abuse of a child in the subject's background.
+Trying: Girvies Davis and Richard Holman
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  Gemini keeps timing out; using the backup script writer for the rest of this run
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  6 scenes, 79 words, avoid-words used: ['dead', 'killed', 'killers', 'murder', 'murders'], first half is missing the place
   asking for a rewrite
-Making video: Cleveland Racketeer Who Kept Walking Free (Shondor Birns)
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  7 scenes, 124 words, avoid-words used: ['killing', 'murders', 'shot'], first half is missing the place
+  asking for a rewrite
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  8 scenes, 151 words, avoid-words used: ['killers', 'murder'], first half is missing the place
+  asking for a rewrite
+  softening remaining words: ['killing', 'murders', 'shot']
+Making video: Two Men, Four crimes (Girvies Davis and Richard Holman)
   picture 1/7
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (4 spots), making another
+  picture has lettering on it (2 spots), making another
   picture 2/7
   picture 3/7
+  picture has lettering on it (7 spots), making another
   picture 4/7
   picture 5/7
-  picture has lettering on it (9 spots), making another
-  picture has lettering on it (7 spots), making another
-  picture has lettering on it (3 spots), making another
-  every try had some lettering; keeping the cleanest and painting it out
-  painted over 3 bits of lettering
   picture 6/7
   picture 7/7
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
   narrating
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
   rendering scene 1/7
@@ -78,9 +84,9 @@ Making video: Cleveland Racketeer Who Kept Walking Free (Shondor Birns)
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 69.7 seconds, 12.7 MB
+Video ready: 70.3 seconds, 12.4 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-28-shondor-birns.mp4
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-29-girvies-davis-and-richard-holman.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Queued in Buffer for TikTok (post 6b0a395deab081a3f516dd46).
+Queued in Buffer for TikTok (post 6b0b76945e276ead9fe8f2eb).
