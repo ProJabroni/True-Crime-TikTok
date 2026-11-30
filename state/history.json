@@ -474,5 +474,15 @@
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-29-girvies-davis-and-richard-holman.mp4",
     "buffer_post": "6b0b76945e276ead9fe8f2eb",
     "ai_label": true
+  },
+  {
+    "date": "2026-11-30",
+    "title": "The Standoff at El Centro College",
+    "wikipedia": "https://en.wikipedia.org/wiki/2016_shooting_of_Dallas_police_officers",
+    "seconds": 71.8,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-30-2016-shooting-of-dallas-police-officers.mp4",
+    "buffer_post": "6b0cd379fdca5b4894212b56",
+    "ai_label": true
   }
 ]
