@@ -484,5 +484,15 @@
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-11-30-2016-shooting-of-dallas-police-officers.mp4",
     "buffer_post": "6b0cd379fdca5b4894212b56",
     "ai_label": true
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Shepherd's Dark Secret",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michel_Lambin",
+    "seconds": 78.0,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-01-michel-lambin.mp4",
+    "buffer_post": "6b0e9189997512c96a39529d",
+    "ai_label": true
   }
 ]
