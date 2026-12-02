@@ -494,5 +494,15 @@
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-01-michel-lambin.mp4",
     "buffer_post": "6b0e9189997512c96a39529d",
     "ai_label": true
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Why did a follower draw devils on trial?",
+    "wikipedia": "https://en.wikipedia.org/wiki/Patricia_Krenwinkel",
+    "seconds": 76.7,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-02-patricia-krenwinkel.mp4",
+    "buffer_post": "6b1043c76b6400d5f7e04f03",
+    "ai_label": true
   }
 ]
