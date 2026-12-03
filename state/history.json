@@ -504,5 +504,15 @@
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-02-patricia-krenwinkel.mp4",
     "buffer_post": "6b1043c76b6400d5f7e04f03",
     "ai_label": true
+  },
+  {
+    "date": "2026-12-03",
+    "title": "The Prisoner Who Targeted Guards",
+    "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Paul_Cretzer",
+    "seconds": 77.6,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-03-joseph-paul-cretzer.mp4",
+    "buffer_post": "6b11d214af481122b1e30359",
+    "ai_label": true
   }
 ]
