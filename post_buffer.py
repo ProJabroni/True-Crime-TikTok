@@ -28,6 +28,7 @@ def record(status, **extra):
     history = json.loads(HISTORY.read_text()) if HISTORY.exists() else []
     history.append({"date": META["date"], "title": META["title"],
                     "wikipedia": META["wikipedia_url"], "seconds": META["seconds"],
+                    **({"part": META["part"]} if META.get("part") else {}),
                     "status": status, **extra})
     HISTORY.write_text(json.dumps(history, indent=2, ensure_ascii=False) + "\n")
 
@@ -99,8 +100,16 @@ def main():
       }
     }"""
     draft = os.environ.get("BUFFER_DRAFT", "").lower() == "true"
+    mode = os.environ.get("BUFFER_MODE", "").strip() or CFG.get("buffer_mode", "customScheduled")
     post = {"channelId": channel, "text": META["caption"], "schedulingType": "automatic",
-            "mode": os.environ.get("BUFFER_MODE", "").strip() or CFG.get("buffer_mode", "addToQueue"), "assets": [{"video": {"url": url}}]}
+            "mode": mode, "assets": [{"video": {"url": url}}]}
+    due = None
+    if mode == "customScheduled" and not draft:
+        # Book the exact 7pm slot: one a day, never close to the last post (TikTok blocks those as spam).
+        from buffer_queue import NY, next_slot
+        due = next_slot(key)
+        post["dueAt"] = due.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        log(f"Booking it for {due.astimezone(NY):%a %b %d, %I:%M%p} New York time.")
     if draft:  # test runs: save as a Buffer draft, which never publishes
         post["saveToDraft"] = True
         log("Test run: saving to Buffer as a draft (it will not be published).")
@@ -122,7 +131,8 @@ def main():
             if i == 1:
                 log("Note: turn on the AI-generated label for these posts in TikTok/Buffer.")
             record("Buffer draft (test)" if draft else "queued in Buffer",
-                   video=url, buffer_post=post_id, ai_label=(i == 0))
+                   video=url, buffer_post=post_id, ai_label=(i == 0),
+                   **({"due_at": post["dueAt"]} if due else {}))
             return
         record("Buffer error", video=url, error=result.get("message", str(result)))
         sys.exit(f"Buffer could not create the post: {result.get('message', result)}")

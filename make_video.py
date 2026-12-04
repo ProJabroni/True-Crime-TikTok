@@ -27,6 +27,9 @@ ROOT = Path(__file__).resolve().parent
 CFG = json.loads((ROOT / "config.json").read_text())
 STATE = ROOT / "state"
 USED_FILE = STATE / "used.json"
+PENDING_FILE = STATE / "pending-part2.json"  # Part 2 of a two-part case, made on the next run
+HISTORY_FILE = STATE / "history.json"
+REAL_RUN = os.environ.get("POST", "true").lower() == "true"  # test runs never touch Part 2
 OUT = ROOT / "out"
 WORK = OUT / "work"
 FPS = 30
@@ -409,24 +412,25 @@ def missing_setting(script):
     return missing
 
 
-CTA_RX = re.compile(r"\b(follow|subscribe)\b.*\bfor more\b|^(and )?(like|follow|subscribe|smash)\b", re.I)
+CTA_RX = re.compile(r"\b(follow|subscribe)\b.*\bfor more\b|^(and )?(like|follow|subscribe|smash)\b"
+                    r"|\bpart (two|2)\b.*\b(tomorrow|next)\b", re.I)
 
 
-def add_closing_line(script):
-    """Every video ends with the same spoken like-and-follow line (any the writer added is replaced)."""
+def add_closing_line(script, closing=None):
+    """Every video ends with the same spoken follow line (any the writer added is replaced)."""
     last = script["scenes"][-1]
     sentences = re.split(r"(?<=[.!?])\s+", last["narration"].strip())
     kept = [x for x in sentences if not CTA_RX.search(x.strip())]
-    closing = CFG.get("closing_line", "Like and follow for more cases.")
+    closing = closing or CFG.get("closing_line", "Follow for a new case every night.")
     last["narration"] = " ".join(kept + [closing]).strip()
     return script
 
 
-def write_script(title, text):
+def write_script(title, text, brief=""):
     system = SYSTEM_PROMPT.replace("{avoid_words}", ", ".join(CFG.get("avoid_words", [])))
     for key in ("scenes_min", "scenes_max", "words_min", "words_max"):
         system = system.replace("{" + key + "}", str(CFG[key]))
-    article_part = f"Article title: {title}\n\n{text[:20000]}"
+    article_part = (brief + "\n\n" if brief else "") + f"Article title: {title}\n\n{text[:20000]}"
     user = article_part
     best, best_score = None, None
     for attempt in range(3):
@@ -494,6 +498,65 @@ def write_script(title, text):
             if rx and rx.search(str(sc.get("sfx") or "")):
                 sc["sfx"] = ""
     return best
+
+
+
+# ---------------------------------------------------------------- two-part cases
+
+PART1_BRIEF = (
+    "PART ONE OF TWO. This case will be told in two videos on two nights. Write ONLY part one: who was "
+    "involved, where and when, and what happened up to the turning point of the story (for example the moment "
+    "the investigation takes a key turn or a suspect comes into view). Do not reveal how it ends: no arrest, "
+    "verdict or solution. The last scene states that turning point plainly and seriously, with no cliffhanger "
+    "cliches. (For part one this replaces the rule that the last scene says how the case ended.) The caption "
+    "must not give away the ending either.")
+
+
+def part2_brief(part1):
+    told = " ".join(s["narration"] for s in part1["scenes"])
+    chars = json.dumps(part1.get("characters", []), ensure_ascii=False)
+    return ("PART TWO OF TWO. Part one, posted last night, told this: \"" + told + "\"\n"
+            "Write ONLY part two: carry on from where part one stopped and tell the rest to the end (the "
+            "investigation, the arrest or trial, the outcome, and what happened afterwards). Scene 1 is the hook: one "
+            "short question under 15 words about what part one left open (it is shown on screen). Scene 2 sums up "
+            "part one in one sentence, saying when and where it happened. Use these same characters, with the same "
+            "tags and looks: " + chars)
+
+
+def last_posted_part():
+    for h in reversed(load_json(HISTORY_FILE, [])):
+        if "queued" in h.get("status", ""):
+            return h.get("part")
+    return None
+
+
+def part1_blocked(pending):
+    """True if Part 1 of the saved case never reached TikTok, so Part 2 would make no sense."""
+    entry = next((h for h in reversed(load_json(HISTORY_FILE, []))
+                  if h.get("part") == 1 and h.get("wikipedia") == pending.get("wikipedia_url")
+                  and "queued" in h.get("status", "")), None)
+    if not entry:
+        return True
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    if not key or not entry.get("buffer_post"):
+        return False
+    try:
+        from buffer_queue import gql as buffer_gql
+        data = buffer_gql(key, "query($input: PostInput!) { post(input: $input) { status } }",
+                          {"input": {"id": entry["buffer_post"]}})
+        return (data.get("data") or {}).get("post", {}).get("status") == "error"
+    except Exception as e:  # noqa: BLE001
+        log(f"  couldn't check Part 1 in Buffer ({e}); making Part 2 anyway")
+        return False
+
+
+def same_cast(part1, part2):
+    """Part 2 keeps Part 1's place, era and character looks so the pictures match."""
+    part2["setting"] = part1.get("setting") or part2.get("setting")
+    tags = {c.get("tag") for c in part1.get("characters", [])}
+    part2["characters"] = part1.get("characters", []) + [c for c in part2.get("characters", [])
+                                                         if c.get("tag") not in tags]
+    return part2
 
 
 # ---------------------------------------------------------------- media
@@ -1046,7 +1109,7 @@ def chunk_words(text, max_words=4):
     return chunks
 
 
-def build_captions(scenes, title):
+def build_captions(scenes, title, part=None):
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}",
         "WrapStyle: 0", "ScaledBorderAndShadow: yes", "",
@@ -1058,6 +1121,7 @@ def build_captions(scenes, title):
         "Style: Cap,Comic Neue,78,&H00000000,&H00000000,&H0099F5FF,&H00000000,-1,0,0,0,100,100,0,0,3,16,0,2,90,90,560,1",
         "Style: Title,Bangers,104,&H0000E1FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,8,6,8,70,70,230,1",
         "Style: SFX,Bangers,190,&H0000E1FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,4,0,1,11,8,5,40,40,0,1",
+        "Style: Part,Bangers,76,&H0000E1FF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,3,0,1,6,4,8,70,70,250,1",
         # Opening hook: big, centred, readable with the sound off.
         "Style: Hook,Bangers,124,&H0000E1FF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,9,6,5,70,70,0,1",
         "", "[Events]",
@@ -1074,8 +1138,10 @@ def build_captions(scenes, title):
         lines.append(f"Dialogue: 1,{ass_time(0)},{ass_time(end)},Title,,0,0,0,,"
                      f"{{\\fad(200,300)}}{ass_text(title.upper())}")
     end = scenes[-1]["start"] + scenes[-1]["dur"]
-    lines.append(f"Dialogue: 1,{ass_time(end - 3.0)},{ass_time(end)},Title,,0,0,0,,"
-                 "{\\fad(300,0)}LIKE & FOLLOW\\NFOR MORE CASES")
+    card = CFG.get("part1_end_card" if part == 1 else "end_card", "FOLLOW FOR A NEW\\NCASE EVERY NIGHT")
+    lines.append(f"Dialogue: 1,{ass_time(end - 3.0)},{ass_time(end)},Title,,0,0,0,,{{\\fad(300,0)}}{card}")
+    if part:  # small "PART 1" / "PART 2" label at the top for the whole video
+        lines.append(f"Dialogue: 1,{ass_time(0)},{ass_time(end - 3.0)},Part,,0,0,0,,PART {part}")
     for i, sc in enumerate(s for s in scenes if s.get("sfx")):
         x, angle = (330, 10) if i % 2 == 0 else (750, -10)
         start = sc["start"] + 0.15
@@ -1122,7 +1188,7 @@ def render_scene(i, image, audio, dur, out):
            "-c:a", "aac", "-b:a", "192k", "-ac", "2", out)
 
 
-def render_video(scenes, title, work, final):
+def render_video(scenes, title, work, final, part=None):
     t = 0.0
     for sc in scenes:
         sc["voice_dur"] = duration(sc["audio"])
@@ -1138,7 +1204,7 @@ def render_video(scenes, title, work, final):
         log(f"  rendering scene {i + 1}/{len(scenes)}")
         render_scene(i, sc["image"], sc["audio"], sc["dur"], work / f"scene_{i:02d}.mp4")
     (work / "list.txt").write_text("".join(f"file 'scene_{i:02d}.mp4'\n" for i in range(len(scenes))))
-    (work / "captions.ass").write_text(build_captions(scenes, title))
+    (work / "captions.ass").write_text(build_captions(scenes, title, part))
     subs = f"ass=captions.ass:fontsdir={ROOT / 'fonts'}"
     music = make_background_music(t, work / "music.wav")
     if music:
@@ -1187,8 +1253,18 @@ def main():
     if not CF_AVAILABLE:
         log("Cloudflare's free allowance is not available right now; using the local picture generator.")
 
-    script = None
-    for n, title in enumerate(candidates(set(used))):
+    script, part, part2 = None, None, None
+    pending = load_json(PENDING_FILE, None) if REAL_RUN else None
+    if pending and part1_blocked(pending):
+        log(f"Part 1 of {pending.get('wikipedia_title')} never reached TikTok, so its Part 2 is dropped.")
+        PENDING_FILE.unlink()
+        pending = None
+    if pending:
+        script, part = pending["script"], 2
+        title = real_title = pending["wikipedia_title"]
+        url = pending["wikipedia_url"]
+        log(f"Making Part 2 of {real_title}")
+    for n, title in enumerate([] if pending else candidates(set(used))):
         if n >= CFG.get("max_candidates", 24):
             break
         log(f"Trying: {title}")
@@ -1207,11 +1283,26 @@ def main():
             if dark:
                 log(f"  case involves sexual violence or child victims ({dark}), skipping")
                 continue
-            script = write_script(real_title, text)
+            two = (CFG.get("two_part_cases") and len(text) >= CFG.get("two_part_min_chars", 15000)
+                   and last_posted_part() != 2)  # a single case after each two-parter, for variety
+            script = write_script(real_title, text, PART1_BRIEF if two else "")
             if script.get("skip"):
                 log(f"  skipped by writer: {script.get('reason', '')}")
                 script = None
                 continue
+            if two:
+                log("  long case: telling it in two parts")
+                try:
+                    part2 = write_script(real_title, text, part2_brief(script))
+                except ValueError as e:
+                    log(f"  part two failed: {e}")
+                    part2 = None
+                if part2 and not part2.get("skip"):
+                    part, part2 = 1, same_cast(script, part2)
+                else:
+                    log("  no good part two; telling it in one video instead")
+                    part2 = None
+                    script = write_script(real_title, text)
             break
         except (ValueError, json.JSONDecodeError, requests.RequestException) as e:
             log(f"  failed: {e}")
@@ -1221,9 +1312,10 @@ def main():
         sys.exit("No usable article this run; try again.")
     # Remember skipped articles now, but the chosen case only once its video is finished,
     # so a failed run doesn't use it up.
-    save_json(USED_FILE, [t for t in used if t not in (title, real_title)])
+    if not pending:
+        save_json(USED_FILE, [t for t in used if t not in (title, real_title)])
 
-    add_closing_line(script)
+    add_closing_line(script, CFG.get("part1_closing_line") if part == 1 else None)
     script["title"] = untag(script.get("title", ""))
     script["caption"] = untag(script.get("caption", ""))
     for sc in script["scenes"]:
@@ -1245,7 +1337,7 @@ def main():
         sc["audio"] = audio
 
     final = OUT / "video.mp4"
-    total = render_video(scenes, script.get("title", ""), WORK, final)
+    total = render_video(scenes, script.get("title", ""), WORK, final, part)
     if total < CFG.get("min_seconds", 61) - 0.5:
         sys.exit(f"Video is only {total:.1f}s; not posting a video under the minimum length.")
     log(f"Video ready: {total:.1f} seconds, {final.stat().st_size / 1e6:.1f} MB")
@@ -1259,6 +1351,10 @@ def main():
     teaser = script.get("caption", "").strip()
     if not teaser.endswith("?"):  # always invite comments
         teaser = (teaser + " " if teaser else "") + random.choice(CFG.get("caption_questions", ["What do you think happened?"]))
+    if part == 1:
+        teaser = f"Part 1 of 2: {teaser}"
+    elif part == 2:
+        teaser = f"Part 2 of 2 (Part 1 is on my page): {teaser}"
     script["caption"] = teaser
     rx = avoid_regex()
     source = "Wikipedia" if rx and rx.search(real_title) else f"Wikipedia, \"{real_title}\""
@@ -1269,13 +1365,18 @@ def main():
     save_json(OUT / "meta.json", {
         "date": today,
         "slug": f"{today}-{slugify(real_title)}",
-        "title": script.get("title", real_title),
+        "title": script.get("title", real_title) + (f" (Part {part})" if part else ""),
+        "part": part,
         "wikipedia_title": real_title,
         "wikipedia_url": url,
         "caption": caption,
         "seconds": round(total, 1),
         "narration": [s["narration"] for s in scenes],
     })
+    if REAL_RUN and part == 1:  # the next run makes Part 2 from this
+        save_json(PENDING_FILE, {"script": part2, "wikipedia_title": real_title, "wikipedia_url": url})
+    elif REAL_RUN and part == 2 and PENDING_FILE.exists():
+        PENDING_FILE.unlink()
 
 
 if __name__ == "__main__":

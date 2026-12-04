@@ -73,8 +73,16 @@
   "captions": true,
   "show_title_card": true,
   "hook_on_screen": true,
+  "closing_line": "Follow for a new case every night.",
+  "end_card": "FOLLOW FOR A NEW\\NCASE EVERY NIGHT",
 
-  "buffer_mode": "addToQueue",
+  "two_part_cases": true,
+  "two_part_min_chars": 15000,
+  "part1_closing_line": "Part two is tomorrow night. Follow so you don't miss it.",
+  "part1_end_card": "PART 2\\NTOMORROW NIGHT",
+
+  "buffer_mode": "customScheduled",
+  "post_hour_new_york": 19,
   "max_waiting_in_buffer": 1,
   "extra_hashtags": ["truecrime", "truecrimetok", "coldcase"],
   "max_hashtags": 6,

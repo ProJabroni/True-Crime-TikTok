@@ -39,12 +39,18 @@ posts it to TikTok.
 first test. When it finishes (about 10 minutes), open the run and download **video** at the
 bottom to watch it.
 
-After that it runs by itself every day: the video is made around 3pm New York time (with
-backup tries at 4pm and 5pm in case GitHub's timer is late) and Buffer posts it at 7pm.
-Set the posting time in Buffer (one slot per day); change the making time in
-`.github/workflows/daily-video.yml`.
+After that it runs by itself every day. GitHub's timer is often hours late, so it tries four
+times a day; a try makes a video only when none is booked yet, and books it in Buffer for an
+exact time: the next free 7pm New York (`post_hour_new_york`), one a day, never within 20 hours
+of the last post (TikTok blocks posts that go out close together as spam).
 
-**Make a real video right now** (it goes to your Buffer queue): edit `post-now.txt`
+**Two-part cases** (`two_part_cases`): a long case (`two_part_min_chars`) is told as Part 1 and
+Part 2 on two nights. Part 1 stops at the turning point and ends "Part two is tomorrow night.
+Follow so you don't miss it."; the next run makes Part 2 from the saved script
+(`state/pending-part2.json`), with the same people and setting. After a two-parter comes a
+single case. If Part 1 never reached TikTok, its Part 2 is dropped.
+
+**Make a real video right now** (it posts straight away): edit `post-now.txt`
 (pencil icon, change anything, Commit). **Make a test video** (Buffer draft only): edit `test-run.txt`.
 
 **When the free online services run out**, the video is still made: pictures come from a
@@ -65,7 +71,7 @@ Edit `config.json` (pencil icon on GitHub):
   the case, up to `max_hashtags`. Every caption ends with a question to get comments; if the writer
   forgets, one from `caption_questions` is added
 - `cloudflare_voice`: narrator voice, e.g. `zeus`, `orion`, `arcas`, `apollo` (male) or `luna`, `athena`, `hera` (female)
-- `buffer_mode`: `addToQueue` (next queue slot) or `shareNow`
+- `buffer_mode`: `customScheduled` (the next free 7pm, the default), `addToQueue` (Buffer's queue) or `shareNow`
 - `image_style`: the art style. Default is color comic book; for manga, copy the text of
   `image_style_manga_example` into `image_style`
 - `sfx`: comic sound-effect words on screen (off: `false`)

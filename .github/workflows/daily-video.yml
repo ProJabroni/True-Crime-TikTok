@@ -4,11 +4,13 @@ on:
   push:                     # edit test-run.txt = test video (Buffer draft only); edit post-now.txt = real video now
     branches: [main]
     paths: [test-run.txt, post-now.txt]
-  schedule:                 # Make the video in the afternoon so it's ready for Buffer's 7pm post.
-    - cron: "7 19 * * *"    # 3:07pm New York (2:07pm in winter)
-    - cron: "13 20 * * *"   # backup: 4:13pm New York, only if GitHub's timer skipped or the run failed
-    - cron: "17 21 * * *"   # backup: 5:17pm New York, same
-                            # A backup does nothing if today's video is already in Buffer.
+  schedule:                 # GitHub's timer often runs hours late, so try four times a day.
+    - cron: "23 4 * * *"    # about 11pm New York
+    - cron: "23 9 * * *"    # about 4am
+    - cron: "23 14 * * *"   # about 9am
+    - cron: "23 18 * * *"   # about 1pm
+                            # A run makes a video only if none is booked yet; each video is booked
+                            # in Buffer for the next free 7pm (New York), so one goes out a day.
   workflow_dispatch:
     inputs:
       post:
@@ -42,8 +44,8 @@ jobs:
           TODAY=$(date -u +%F)
           SKIP=false
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            if jq -e --arg d "$TODAY" 'map(select(.date == $d and (.status | test("queued|made, not posted")))) | length > 0' state/history.json > /dev/null; then
-              echo "Today's video is already done; nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
+            if jq -e --arg d "$TODAY" 'map(select(.date == $d and (.status | test("made, not posted")))) | length > 0' state/history.json > /dev/null; then
+              echo "Today's video is made but waiting to be posted (see post-latest.txt); nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
               SKIP=true
             else
               pip install -q requests
@@ -51,7 +53,7 @@ jobs:
               MAX=$(jq -r '.max_waiting_in_buffer // 1' config.json)
               echo "TikTok posts already waiting in Buffer: $WAITING (limit $MAX)"
               if [ "${WAITING:-0}" -ge "$MAX" ] 2>/dev/null; then
-                echo "A video is still waiting in Buffer; skipping today so they don't pile up." | tee -a "$GITHUB_STEP_SUMMARY"
+                echo "The next video is already booked in Buffer; nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
                 SKIP=true
               fi
             fi
@@ -105,6 +107,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFLARE_API_TOKENS }}
           TOKENIZERS_PARALLELISM: "false"
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}   # to check Part 1 reached TikTok before making Part 2
         run: |
           set -o pipefail
           mkdir -p out
@@ -161,6 +164,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
           BUFFER_DRAFT: ${{ env.POST != 'true' }}
+          BUFFER_MODE: ${{ contains(github.event.head_commit.message, 'post-now') && 'shareNow' || '' }}
           VIDEO_URL: ${{ steps.pages.outputs.url }}
         run: |
           set -o pipefail
