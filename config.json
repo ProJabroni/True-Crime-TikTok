@@ -77,7 +77,7 @@
   "end_card": "FOLLOW FOR A NEW\\NCASE EVERY NIGHT",
 
   "two_part_cases": true,
-  "two_part_min_chars": 15000,
+  "two_part_min_chars": 9000,
   "part1_closing_line": "Part two is tomorrow night. Follow so you don't miss it.",
   "part1_end_card": "PART 2\\NTOMORROW NIGHT",
 
