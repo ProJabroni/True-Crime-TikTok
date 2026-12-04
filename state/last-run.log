@@ -31,61 +31,75 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Looking in Category:Murder in London
-  448 unused articles
-Trying: Killing of Rachel Nickell
-  case involves sexual violence or child victims (sexual violence in the article), skipping
-Trying: Catherine Eddowes
-  script written by gemini-3.8-flash
-  7 scenes, 126 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
-  script written by gemini-3.6-flash
-  7 scenes, 126 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
-  script written by gemini-3.6-flash
-  7 scenes, 136 words, first half is missing the place
-  asking for a rewrite
-  long case: telling it in two parts
-  Gemini gemini-3.8-flash busy (503), retrying
-  Gemini gemini-3.8-flash busy (503), retrying
-  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
-  Gemini keeps timing out; using the backup script writer for the rest of this run
-  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
-  6 scenes, 79 words, avoid-words used: ['killed', 'killer'], first half is missing the place
-  asking for a rewrite
-  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
-  6 scenes, 110 words, avoid-words used: ['blood'], first half is missing the place
-  asking for a rewrite
-  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
-  8 scenes, 127 words, avoid-words used: ['killer', 'murder', 'murders'], first half is missing the place
-  asking for a rewrite
-  softening remaining words: ['killer', 'murder', 'murders']
-Making video: The False Name Before the Dark (Catherine Eddowes)
-  picture 1/7
-  picture 2/7
-  picture 3/7
-  picture 4/7
-  picture 5/7
+Making Part 2 of Catherine Eddowes
+Making video: Who was her perpetrator? (Catherine Eddowes)
+  picture 1/8
   picture has lettering on it (1 spots), making another
-  picture 6/7
-  picture 7/7
+  picture has lettering on it (2 spots), making another
+  picture 2/8
+  picture has lettering on it (1 spots), making another
+  picture 3/8
+  picture 4/8
+  picture has lettering on it (2 spots), making another
+  picture has lettering on it (4 spots), making another
+  picture has lettering on it (4 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 4 bits of lettering
+  picture 5/8
+  image attempt 1 failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (363f982d-af21-4817-89a1-ce047ccb8350)","code":8007}],"success":false,"result":{},"messages":[]}
+  picture has lettering on it (2 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (1 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 2 bits of lettering
+  picture 6/8
+  picture has lettering on it (10 spots), making another
+  picture has lettering on it (4 spots), making another
+  picture has lettering on it (3 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 3 bits of lettering
+  picture 7/8
+  picture 8/8
+  Cloudflare's free allowance ran out; switching to the local picture generator
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
+  loading the local picture generator (first time takes a few minutes)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+The config attributes {'skip_prk_steps': True} were passed to LCMScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (100 > 77). Running this sequence through the model will result in indexing errors
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   narrating
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
-  rendering scene 1/7
-  rendering scene 2/7
-  rendering scene 3/7
-  rendering scene 4/7
-  rendering scene 5/7
-  rendering scene 6/7
-  rendering scene 7/7
+  rendering scene 1/8
+  rendering scene 2/8
+  rendering scene 3/8
+  rendering scene 4/8
+  rendering scene 5/8
+  rendering scene 6/8
+  rendering scene 7/8
+  rendering scene 8/8
   background music added
-Video ready: 73.9 seconds, 14.6 MB
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
+Video ready: 64.4 seconds, 9.8 MB
+  waiting for GitHub Pages (200)
+  waiting for GitHub Pages (200)
+  waiting for GitHub Pages (200)
 Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-04-catherine-eddowes.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Sat Dec 05, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b130800e6d8f4e4b99a4ea5).
+Booking it for Sun Dec 06, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b133ed7eaa13026b61697ac).

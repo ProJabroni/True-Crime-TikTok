@@ -537,5 +537,17 @@
     "buffer_post": "6b130800e6d8f4e4b99a4ea5",
     "ai_label": true,
     "due_at": "2026-12-06T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Who was her perpetrator? (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Eddowes",
+    "seconds": 64.4,
+    "part": 2,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-04-catherine-eddowes.mp4",
+    "buffer_post": "6b133ed7eaa13026b61697ac",
+    "ai_label": true,
+    "due_at": "2026-12-07T00:00:00.000Z"
   }
 ]
