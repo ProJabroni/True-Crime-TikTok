@@ -525,5 +525,17 @@
     "buffer_post": "6b12484bf33bf60cfdace996",
     "ai_label": true,
     "due_at": "2026-12-05T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "The False Name Before the Dark (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Eddowes",
+    "seconds": 73.9,
+    "part": 1,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-04-catherine-eddowes.mp4",
+    "buffer_post": "6b130800e6d8f4e4b99a4ea5",
+    "ai_label": true,
+    "due_at": "2026-12-06T00:00:00.000Z"
   }
 ]
