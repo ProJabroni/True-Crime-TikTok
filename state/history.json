@@ -514,5 +514,16 @@
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-03-joseph-paul-cretzer.mp4",
     "buffer_post": "6b11d214af481122b1e30359",
     "ai_label": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "A Multi State Investigation in 1984",
+    "wikipedia": "https://en.wikipedia.org/wiki/Norman_Newsted",
+    "seconds": 70.8,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-04-norman-newsted.mp4",
+    "buffer_post": "6b12484bf33bf60cfdace996",
+    "ai_label": true,
+    "due_at": "2026-12-05T00:00:00.000Z"
   }
 ]
