@@ -549,5 +549,16 @@
     "buffer_post": "6b133ed7eaa13026b61697ac",
     "ai_label": true,
     "due_at": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Mystery Along Merritt Parkway",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bra_murders",
+    "seconds": 75.3,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-05-bra-murders.mp4",
+    "buffer_post": "6b136a96a9e9f3efc0eed701",
+    "ai_label": true,
+    "due_at": "2026-12-08T00:00:00.000Z"
   }
 ]
