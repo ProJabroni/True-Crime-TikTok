@@ -31,41 +31,31 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Cloudflare's free allowance is not available right now; using the local picture generator.
-Making Part 2 of Juan Corona
-Making video: The Ledger Evidence in Sutter County (Juan Corona)
+Looking in Category:Unsolved murders in the United States
+  573 unused articles
+Trying: Michael Francke
+  script written by gemini-3.8-flash
+  8 scenes, 120 words, first half is missing the place
+  asking for a rewrite
+  script written by gemini-3.8-flash
+  7 scenes, 129 words
+Making video: The Oregon Prison Director Mystery (Michael Francke)
   picture 1/7
-[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
-[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
-[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
-  loading the local picture generator (first time takes a few minutes)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
-  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
-
-The config attributes {'skip_prk_steps': True} were passed to LCMScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
-[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (108 > 77). Running this sequence through the model will result in indexing errors
-[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['states , minimalist comic book illustration , simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
+  picture has lettering on it (5 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (8 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 1 bits of lettering
   picture 2/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['minimalist comic book illustration , simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 3/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['book illustration , simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
-  picture text check (Gemini vision) failed: gemini-3.5-flash-lite: ReadTimeout
-  picture text check (Gemini vision) failed: gemini-3.5-flash-lite: ReadTimeout
-  Gemini vision keeps failing; using OCR only for the rest of this video
   picture 4/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['minimalist comic book illustration , simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 5/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['comic book illustration , simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 6/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['book illustration , simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
+  picture has lettering on it (1 spots), making another
   picture 7/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['colors , no text']
   narrating
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
@@ -78,10 +68,10 @@ The following part of your input was truncated because CLIP can only handle sequ
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 76.8 seconds, 14.5 MB
-  waiting for GitHub Pages (200)
-  waiting for GitHub Pages (200)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-05-juan-corona.mp4
+Video ready: 70.5 seconds, 12.9 MB
+  waiting for GitHub Pages (404)
+  waiting for GitHub Pages (404)
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-05-michael-francke.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Wed Dec 09, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b145ab0917a597feb491ebf).
+Booking it for Thu Dec 10, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b148cbf8f3fff7d7293ed6e).

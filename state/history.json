@@ -584,5 +584,16 @@
     "buffer_post": "6b145ab0917a597feb491ebf",
     "ai_label": true,
     "due_at": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Oregon Prison Director Mystery",
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Francke",
+    "seconds": 70.5,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-05-michael-francke.mp4",
+    "buffer_post": "6b148cbf8f3fff7d7293ed6e",
+    "ai_label": true,
+    "due_at": "2026-12-11T00:00:00.000Z"
   }
 ]
