@@ -572,5 +572,17 @@
     "buffer_post": "6b141819d6128a66acac28f4",
     "ai_label": true,
     "due_at": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Ledger Evidence in Sutter County (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Juan_Corona",
+    "seconds": 76.8,
+    "part": 2,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-05-juan-corona.mp4",
+    "buffer_post": "6b145ab0917a597feb491ebf",
+    "ai_label": true,
+    "due_at": "2026-12-10T00:00:00.000Z"
   }
 ]
