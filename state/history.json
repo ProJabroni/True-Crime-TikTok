@@ -630,5 +630,17 @@
     "buffer_post": "6b15a85ed2f760b73392f4be",
     "ai_label": true,
     "due_at": "2026-12-14T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The Secret Circle of Sala Sweden (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sala_gang",
+    "seconds": 69.7,
+    "part": 1,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-sala-gang.mp4",
+    "buffer_post": "6b15e67ce154bdb5d428181e",
+    "ai_label": true,
+    "due_at": "2026-12-15T00:00:00.000Z"
   }
 ]
