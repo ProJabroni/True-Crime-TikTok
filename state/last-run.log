@@ -31,120 +31,35 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Looking in Category:Unsolved murders in the United Kingdom
-  219 unused articles
-Trying: Murder of Jean McConville
-  not the right kind of case (Category:Terrorism deaths in Northern Ireland), skipping
-Trying: Green Bicycle Case
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  8 scenes, 127 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  8 scenes, 115 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  8 scenes, 135 words, first half is missing the place
-  asking for a rewrite
-  long case: telling it in two parts
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  7 scenes, 126 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  8 scenes, 124 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  8 scenes, 123 words, first half is missing the place
-  asking for a rewrite
-Making video: The Green Bicycle Mystery (Green Bicycle Case)
-  picture 1/8
-  picture 2/8
-  picture 3/8
-  picture 4/8
-  picture 5/8
-  picture 6/8
-  picture 7/8
-  picture 8/8
-  picture has lettering on it (2 spots), making another
+Making Part 2 of Green Bicycle Case
+Making video: The Mystery of the Green Bicycle (Green Bicycle Case)
+  picture 1/7
+  picture 2/7
+  picture 3/7
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (1 spots), making another
+  image attempt 1 failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (0989fb9e-c3be-4d25-b78b-2fea7254c6c4)","code":8007}],"success":false,"result":{},"messages":[]}
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 1 bits of lettering
+  picture 4/7
+  picture 5/7
+  picture 6/7
+  picture 7/7
   narrating
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
-  rendering scene 1/8
-  rendering scene 2/8
-  rendering scene 3/8
-  rendering scene 4/8
-  rendering scene 5/8
-  rendering scene 6/8
-  rendering scene 7/8
-  rendering scene 8/8
+  rendering scene 1/7
+  rendering scene 2/7
+  rendering scene 3/7
+  rendering scene 4/7
+  rendering scene 5/7
+  rendering scene 6/7
+  rendering scene 7/7
   background music added
-Video ready: 74.4 seconds, 13.0 MB
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
+Video ready: 67.4 seconds, 12.8 MB
+  waiting for GitHub Pages (200)
+  waiting for GitHub Pages (200)
 Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-green-bicycle-case.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Fri Dec 11, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b14b2e26f7991d6c5fb3fcb).
+Booking it for Sat Dec 12, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b1569f51835e1e9e955ebcf).
