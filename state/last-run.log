@@ -31,22 +31,57 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Making Part 2 of Green Bicycle Case
-Making video: The Mystery of the Green Bicycle (Green Bicycle Case)
+Looking in Category:American murderers
+  3545 unused articles
+Trying: Gerald and Charlene Gallego
+  case involves sexual violence or child victims (sexual violence in the article), skipping
+Trying: Nikolay Soltys
+  case involves sexual violence or child victims (Category:Child filicides in the United States), skipping
+Trying: Ron Lyle
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  8 scenes, 131 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  skipped by writer: The article is a general sports biography of professional boxer Ron Lyle rather than an article focused on a specific criminal case.
+Trying: Richard Kuklinski
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  Gemini keeps timing out; using the backup script writer for the rest of this run
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  6 scenes, 68 words, avoid-words used: ['murders']
+  asking for a rewrite
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  7 scenes, 130 words, avoid-words used: ['dead', 'murder'], first half is missing the place
+  asking for a rewrite
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  6 scenes, 75 words, first half is missing the place
+  asking for a rewrite
+  softening remaining words: ['dead', 'murder']
+Making video: Iceman's Hidden Life (Richard Kuklinski)
   picture 1/7
+  picture has lettering on it (1 spots), making another
   picture 2/7
   picture 3/7
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
-  image attempt 1 failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (0989fb9e-c3be-4d25-b78b-2fea7254c6c4)","code":8007}],"success":false,"result":{},"messages":[]}
-  every try had some lettering; keeping the cleanest and painting it out
-  painted over 1 bits of lettering
   picture 4/7
+  picture has lettering on it (7 spots), making another
+  image attempt 1 failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (dbb25047-3eca-4b9d-8ca0-29eeac322529)","code":8007}],"success":false,"result":{},"messages":[]}
+  picture has lettering on it (1 spots), making another
+  picture text check (Gemini vision) failed: gemini-3.5-flash-lite: ReadTimeout
+  painted over 4 bits of lettering
   picture 5/7
   picture 6/7
   picture 7/7
+  picture has lettering on it (2 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (1 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 1 bits of lettering
   narrating
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
   rendering scene 1/7
   rendering scene 2/7
@@ -56,10 +91,10 @@ Making video: The Mystery of the Green Bicycle (Green Bicycle Case)
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 67.4 seconds, 12.8 MB
-  waiting for GitHub Pages (200)
-  waiting for GitHub Pages (200)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-green-bicycle-case.mp4
+Video ready: 69.5 seconds, 12.1 MB
+  waiting for GitHub Pages (404)
+  waiting for GitHub Pages (404)
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-richard-kuklinski.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Sat Dec 12, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b1569f51835e1e9e955ebcf).
+Booking it for Sun Dec 13, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b15a85ed2f760b73392f4be).

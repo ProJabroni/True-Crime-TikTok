@@ -619,5 +619,16 @@
     "buffer_post": "6b1569f51835e1e9e955ebcf",
     "ai_label": true,
     "due_at": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Iceman's Hidden Life",
+    "wikipedia": "https://en.wikipedia.org/wiki/Richard_Kuklinski",
+    "seconds": 69.5,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-richard-kuklinski.mp4",
+    "buffer_post": "6b15a85ed2f760b73392f4be",
+    "ai_label": true,
+    "due_at": "2026-12-14T00:00:00.000Z"
   }
 ]
