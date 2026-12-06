@@ -595,5 +595,17 @@
     "buffer_post": "6b148cbf8f3fff7d7293ed6e",
     "ai_label": true,
     "due_at": "2026-12-11T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The Green Bicycle Mystery (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Bicycle_Case",
+    "seconds": 74.4,
+    "part": 1,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-green-bicycle-case.mp4",
+    "buffer_post": "6b14b2e26f7991d6c5fb3fcb",
+    "ai_label": true,
+    "due_at": "2026-12-12T00:00:00.000Z"
   }
 ]

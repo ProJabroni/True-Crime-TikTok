@@ -1,0 +1,67 @@
+{
+  "script": {
+    "skip": false,
+    "title": "The Mystery of the Green Bicycle",
+    "setting": {
+      "country": "England",
+      "place": "Little Stretton, Leicestershire",
+      "era": "1910s"
+    },
+    "characters": [
+      {
+        "tag": "[Victim]",
+        "look": "a woman in her early twenties with light brown hair, wearing a 1910s blouse and long dark skirt"
+      },
+      {
+        "tag": "[Suspect]",
+        "look": "a man in his thirties with a broad face, wearing a 1910s grey suit, grey cap, and black boots"
+      },
+      {
+        "tag": "[Detective]",
+        "look": "a middle-aged police officer in a 1910s English constable uniform with a dark tunic"
+      },
+      {
+        "tag": "[Witness]",
+        "look": "a middle-aged male farmer in 1910s English countryside work clothes and a flat cap"
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "Who tried to erase the identity of that green bicycle at the river bottom?",
+        "image_prompt": "A rusted green bicycle frame lying submerged in dark river water, illuminated by light from above."
+      },
+      {
+        "narration": "On July fifth, nineteen nineteen, twenty-one year old Bella Wright was found deceased along a road near Little Stretton, England.",
+        "image_prompt": "An empty dirt country road at dusk in rural Leicestershire, flanked by grassy fields and wooden fences."
+      },
+      {
+        "narration": "Investigators examined the recovered green frame and found a faint serial number inside the front fork.",
+        "image_prompt": "[Detective] stands inside a dimly lit police station holding a metallic bicycle fork, examining it carefully."
+      },
+      {
+        "narration": "That number led police to thirty-three year old teacher Ronald Light, whom they arrested on March fourth, nineteen twenty.",
+        "image_prompt": "[Suspect] stands in a quiet school courtyard, looking back nervously over his shoulder."
+      },
+      {
+        "narration": "Searching the canal further, officers found an army holster belonging to the accused, along with twelve live rounds.",
+        "image_prompt": "[Detective] stands on a muddy canal bank beside calm water, holding a leather object."
+      },
+      {
+        "narration": "At his trial in June nineteen twenty, the suspect admitted throwing his bicycle away in a panic, but denied all wrongdoing.",
+        "image_prompt": "[Suspect] sits calmly inside a traditional dark-wood English courtroom witness box."
+      },
+      {
+        "narration": "After three hours of deliberation, the jury returned a verdict of not guilty, leaving the case permanently unresolved.",
+        "image_prompt": "A quiet, misty English country churchyard with old stone gravestones under soft daylight."
+      }
+    ],
+    "caption": "A submerged bicycle frame turned a cold case into one of Britain's most famous courtroom trials. What do you think really happened?",
+    "hashtags": [
+      "coldcase",
+      "truecrime",
+      "england"
+    ]
+  },
+  "wikipedia_title": "Green Bicycle Case",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Green_Bicycle_Case"
+}
