@@ -642,5 +642,17 @@
     "buffer_post": "6b15e67ce154bdb5d428181e",
     "ai_label": true,
     "due_at": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "How a mystic cult terrorized 1930s Sweden (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sala_gang",
+    "seconds": 70.0,
+    "part": 2,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-sala-gang.mp4",
+    "buffer_post": "6b16033668318216fac103c3",
+    "ai_label": true,
+    "due_at": "2026-12-16T00:00:00.000Z"
   }
 ]

@@ -31,148 +31,17 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Cloudflare's free allowance is not available right now; using the local picture generator.
-Looking in Category:Murder in Sweden
-  198 unused articles
-Trying: Sture Bergwall
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  skipped by writer: This case involves child victims and sexual abuse.
-Trying: Murder of John Hron
-  case involves sexual violence or child victims (Category:Child murder in Sweden), skipping
-Trying: Sala gang
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  Gemini gemini-3.6-flash did not answer (ReadTimeout); trying the next writer
-  script written by gemini-3.5-flash-lite
-  8 scenes, 155 words, avoid-words used: ['murder'], first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash failed: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  script written by gemini-3.5-flash-lite
-  8 scenes, 161 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  Gemini gemini-3.6-flash busy (503), retrying
-  script written by gemini-3.6-flash
-  7 scenes, 125 words, first half is missing the place
-  asking for a rewrite
-  long case: telling it in two parts
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  7 scenes, 121 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash failed: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  script written by gemini-3.5-flash-lite
-  7 scenes, 136 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash busy (503), retrying
-  Gemini gemini-3.6-flash failed: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  script written by gemini-3.5-flash-lite
-  7 scenes, 104 words, first half is missing the place
-  asking for a rewrite
-Making video: The Secret Circle of Sala Sweden (Sala gang)
+Making Part 2 of Sala gang
+Making video: How a mystic cult terrorized 1930s Sweden (Sala gang)
   picture 1/7
-[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
-[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
-[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
-  loading the local picture generator (first time takes a few minutes)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
-  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
-CLIPFeatureExtractor appears to have been deprecated in transformers. Using CLIPImageProcessor instead.
-The config attributes {'skip_prk_steps': True} were passed to LCMScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
-[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (102 > 77). Running this sequence through the model will result in indexing errors
-[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
+  picture has lettering on it (8 spots), making another
   picture 2/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 3/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
-  picture has lettering on it (1 spots), making another
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', simple composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 4/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 5/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['composition , one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 6/7
+  picture text check (Gemini vision) failed: gemini-3.5-flash-lite: ReadTimeout
   picture 7/7
-The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   narrating
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
@@ -187,11 +56,34 @@ The following part of your input was truncated because CLIP can only handle sequ
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  narration voice: gemini
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
+  gemini voice failed on scene 7; trying the next voice for all scenes
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 43.3 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+  narration voice: kokoro
   rendering scene 1/7
   rendering scene 2/7
   rendering scene 3/7
@@ -200,10 +92,10 @@ The following part of your input was truncated because CLIP can only handle sequ
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 69.7 seconds, 12.7 MB
+Video ready: 70.0 seconds, 13.4 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-sala-gang.mp4
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-sala-gang.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Mon Dec 14, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b15e67ce154bdb5d428181e).
+Booking it for Tue Dec 15, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b16033668318216fac103c3).
