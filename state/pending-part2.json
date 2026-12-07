@@ -1,0 +1,63 @@
+{
+  "script": {
+    "skip": false,
+    "title": "Who impaled a judge?",
+    "setting": {
+      "country": "England",
+      "place": "Westminster and London",
+      "era": "1670s"
+    },
+    "characters": [
+      {
+        "tag": "[Magistrate]",
+        "look": "a fifty-six-year-old man with a long graying wig, wearing a dark 17th-century coat and white cravat"
+      },
+      {
+        "tag": "[Informant]",
+        "look": "a middle-aged man in simple 17th-century dark clothing with a solemn expression"
+      },
+      {
+        "tag": "[Doctor]",
+        "look": "a middle-aged man in late 17th-century attire holding a candle"
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "What happened to Sir Edmund Berry Godfrey?",
+        "image_prompt": "[Magistrate] looks concerned, standing in a 17th-century street"
+      },
+      {
+        "narration": "On October twelfth, sixteen seventy-eight, in Westminster, England, Sir Edmund Berry Godfrey, a fifty-six-year-old magistrate, was found deceased in a ditch on Primrose Hill.",
+        "image_prompt": "[Magistrate] lies face down in a ditch, impaled with his sword"
+      },
+      {
+        "narration": "Two committees investigated the crime, but they received conflicting statements about Godfrey's whereabouts before he lost his life.",
+        "image_prompt": "[Informant] talks to a group of men in a 17th-century tavern"
+      },
+      {
+        "narration": "A man named Miles Prance confessed to the crime, but his story was later discredited and he pleaded guilty to perjury.",
+        "image_prompt": "[Magistrate]'s secretary, a man in 17th-century attire, looks shocked"
+      },
+      {
+        "narration": "Three men, Robert Green, Henry Berry, and Lawrence Hill, were sentenced to death based on Prance's false evidence and hanged at Primrose Hill.",
+        "image_prompt": "A 17th-century gallows on Primrose Hill"
+      },
+      {
+        "narration": "Many theories have been proposed about Godfrey's death, but the case remains officially unsolved.",
+        "image_prompt": "[Doctor] examines a document by candlelight"
+      },
+      {
+        "narration": "Some historians believe that Godfrey may have taken his own life, while others think he was unalived by someone who wanted to exploit the situation for their own gain.",
+        "image_prompt": "[Magistrate] stands alone in a 17th-century courtyard, looking troubled"
+      }
+    ],
+    "caption": "What do you think happened to Sir Edmund Berry Godfrey?",
+    "hashtags": [
+      "unsolved",
+      "coldcase",
+      "westminster"
+    ]
+  },
+  "wikipedia_title": "Edmund Berry Godfrey",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Edmund_Berry_Godfrey"
+}
