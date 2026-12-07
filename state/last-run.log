@@ -31,71 +31,175 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Making Part 2 of Sala gang
-Making video: How a mystic cult terrorized 1930s Sweden (Sala gang)
-  picture 1/7
-  picture has lettering on it (8 spots), making another
-  picture 2/7
-  picture 3/7
-  picture 4/7
-  picture 5/7
-  picture 6/7
+Looking in Category:American murderers
+  3542 unused articles
+Trying: James Dale Ritchie
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  Gemini gemini-3.1-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  6 scenes, 84 words, avoid-words used: ['shootout'], first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  script written by gemini-3.1-flash-lite
+  8 scenes, 144 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash busy (503), retrying
+  Gemini gemini-3.6-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite busy (503), retrying
+  Gemini gemini-3.5-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  Gemini gemini-3.1-flash-lite busy (503), retrying
+  Gemini gemini-3.1-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  7 scenes, 97 words, avoid-words used: ['killed', 'killer', 'murders', 'shootout'], first half is missing the place
+  asking for a rewrite
+Making video: The weapon that linked five homicides (James Dale Ritchie)
+  picture 1/8
+  picture 2/8
+  picture 3/8
+  picture 4/8
+  image attempt 1 failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (01dfaeef-f0d9-44cd-8244-222fefef41ec)","code":8007}],"success":false,"result":{},"messages":[]}
+  picture 5/8
+  picture has lettering on it (5 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (7 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 1 bits of lettering
+  picture 6/8
+  picture has lettering on it (2 spots), making another
+  picture has lettering on it (2 spots), making another
+  picture has lettering on it (1 spots), making another
   picture text check (Gemini vision) failed: gemini-3.5-flash-lite: ReadTimeout
-  picture 7/7
+  picture 7/8
+  picture 8/8
   narrating
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-lite-tts) busy (429), waiting
-  gemini voice failed on scene 7; trying the next voice for all scenes
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Collecting en-core-web-sm==3.8.0
-  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 43.3 MB/s  0:00:00
-Installing collected packages: en-core-web-sm
-Successfully installed en-core-web-sm-3.8.0
-[38;5;2m✔ Download and installation successful[0m
-You can now load the package via spacy.load('en_core_web_sm')
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
-  warnings.warn(
-  narration voice: kokoro
-  rendering scene 1/7
-  rendering scene 2/7
-  rendering scene 3/7
-  rendering scene 4/7
-  rendering scene 5/7
-  rendering scene 6/7
-  rendering scene 7/7
+  narration voice: gemini
+  rendering scene 1/8
+  rendering scene 2/8
+  rendering scene 3/8
+  rendering scene 4/8
+  rendering scene 5/8
+  rendering scene 6/8
+  rendering scene 7/8
+  rendering scene 8/8
   background music added
-Video ready: 70.0 seconds, 13.4 MB
+Video ready: 76.2 seconds, 11.7 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-sala-gang.mp4
+  waiting for GitHub Pages (404)
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-james-dale-ritchie.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Tue Dec 15, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b16033668318216fac103c3).
+Booking it for Wed Dec 16, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b16dc68b0836c702c0109ae).

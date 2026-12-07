@@ -654,5 +654,16 @@
     "buffer_post": "6b16033668318216fac103c3",
     "ai_label": true,
     "due_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "The weapon that linked five homicides",
+    "wikipedia": "https://en.wikipedia.org/wiki/James_Dale_Ritchie",
+    "seconds": 76.2,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-james-dale-ritchie.mp4",
+    "buffer_post": "6b16dc68b0836c702c0109ae",
+    "ai_label": true,
+    "due_at": "2026-12-17T00:00:00.000Z"
   }
 ]
