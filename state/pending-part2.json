@@ -1,63 +1,67 @@
 {
   "script": {
     "skip": false,
-    "title": "Who impaled a judge?",
+    "title": "Tracking Down the Creighton Medical Attacker",
     "setting": {
-      "country": "England",
-      "place": "Westminster and London",
-      "era": "1670s"
+      "country": "United States",
+      "place": "Omaha, Nebraska",
+      "era": "2000s"
     },
     "characters": [
       {
-        "tag": "[Magistrate]",
-        "look": "a fifty-six-year-old man with a long graying wig, wearing a dark 17th-century coat and white cravat"
+        "tag": "[Victim]",
+        "look": "a man in his fifties with short grey hair and glasses, wearing a white doctor coat"
       },
       {
-        "tag": "[Informant]",
-        "look": "a middle-aged man in simple 17th-century dark clothing with a solemn expression"
+        "tag": "[Suspect]",
+        "look": "a man in his thirties with short dark hair and a heavy build, wearing a casual dark jacket"
       },
       {
-        "tag": "[Doctor]",
-        "look": "a middle-aged man in late 17th-century attire holding a candle"
+        "tag": "[Detective]",
+        "look": "a man in his forties with short brown hair, wearing a plain grey suit"
       }
     ],
     "scenes": [
       {
-        "narration": "What happened to Sir Edmund Berry Godfrey?",
-        "image_prompt": "[Magistrate] looks concerned, standing in a 17th-century street"
+        "narration": "How did digital records finally place a dismissed resident at the scene?",
+        "image_prompt": "A single laptop glowing on a dark wooden desk in an empty office."
       },
       {
-        "narration": "On October twelfth, sixteen seventy-eight, in Westminster, England, Sir Edmund Berry Godfrey, a fifty-six-year-old magistrate, was found deceased in a ditch on Primrose Hill.",
-        "image_prompt": "[Magistrate] lies face down in a ditch, impaled with his sword"
+        "narration": "In March two thousand eight in Omaha, Nebraska, Dr William Hunter discovered two lives lost inside his home.",
+        "image_prompt": "[Victim] walking down a quiet residential sidewalk past brick houses under afternoon sunlight."
       },
       {
-        "narration": "Two committees investigated the crime, but they received conflicting statements about Godfrey's whereabouts before he lost his life.",
-        "image_prompt": "[Informant] talks to a group of men in a 17th-century tavern"
+        "narration": "Detective Derek Mois reviewed files connecting former resident Anthony Garcia to the dismissals at Creighton University.",
+        "image_prompt": "[Detective] sitting at a metal desk reviewing stacks of paper documents in a dimly lit room."
       },
       {
-        "narration": "A man named Miles Prance confessed to the crime, but his story was later discredited and he pleaded guilty to perjury.",
-        "image_prompt": "[Magistrate]'s secretary, a man in 17th-century attire, looks shocked"
+        "narration": "Phone data showed [Suspect] searching for the Brumback address just minutes after an alarm sounded nearby.",
+        "image_prompt": "A close-up of an old mobile phone resting on a wooden table."
       },
       {
-        "narration": "Three men, Robert Green, Henry Berry, and Lawrence Hill, were sentenced to death based on Prance's false evidence and hanged at Primrose Hill.",
-        "image_prompt": "A 17th-century gallows on Primrose Hill"
+        "narration": "On July fifteenth, two thousand thirteen, law enforcement stopped [Suspect] on a highway in Union County, Illinois.",
+        "image_prompt": "[Suspect] standing beside a car on an empty rural asphalt highway."
       },
       {
-        "narration": "Many theories have been proposed about Godfrey's death, but the case remains officially unsolved.",
-        "image_prompt": "[Doctor] examines a document by candlelight"
+        "narration": "Officers searched the vehicle and recovered a handgun, a lab coat, and a stethoscope.",
+        "image_prompt": "A metal stethoscope resting on the fabric car seat of a vehicle."
       },
       {
-        "narration": "Some historians believe that Godfrey may have taken his own life, while others think he was unalived by someone who wanted to exploit the situation for their own gain.",
-        "image_prompt": "[Magistrate] stands alone in a 17th-century courtyard, looking troubled"
+        "narration": "In October twenty sixteen, a jury found [Suspect] guilty on all counts of the attack.",
+        "image_prompt": "An empty wooden courtroom bench facing a tall judge stand."
+      },
+      {
+        "narration": "A three-judge panel later sentenced [Suspect] to death, concluding the lengthy legal proceedings.",
+        "image_prompt": "A heavy wooden courtroom door closed tight in a quiet hallway."
       }
     ],
-    "caption": "What do you think happened to Sir Edmund Berry Godfrey?",
+    "caption": "How did phone records trap the suspect? Would you have spotted the digital clues?",
     "hashtags": [
-      "unsolved",
+      "omaha",
       "coldcase",
-      "westminster"
+      "investigation"
     ]
   },
-  "wikipedia_title": "Edmund Berry Godfrey",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Edmund_Berry_Godfrey"
+  "wikipedia_title": "Anthony Garcia (serial killer)",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anthony_Garcia_%28serial_killer%29"
 }

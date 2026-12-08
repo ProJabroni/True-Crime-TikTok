@@ -675,5 +675,17 @@
     "status": "Buffer error",
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-edmund-berry-godfrey.mp4",
     "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Why were medical careers ending in tragedy? (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Garcia_%28serial_killer%29",
+    "seconds": 82.9,
+    "part": 1,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-08-anthony-garcia-serial-killer.mp4",
+    "buffer_post": "6b1785d58f7a00e624f2cd6f",
+    "ai_label": true,
+    "due_at": "2026-12-18T00:00:00.000Z"
   }
 ]
