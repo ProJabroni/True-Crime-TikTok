@@ -1,0 +1,73 @@
+{
+  "script": {
+    "skip": false,
+    "title": "The Unsolved Denver Market Street Mystery",
+    "setting": {
+      "country": "United States",
+      "place": "Denver, Colorado",
+      "era": "1890s",
+      "when": "September 3, 1894",
+      "where": "Denver, Colorado"
+    },
+    "characters": [
+      {
+        "tag": "[Victim Tapper]",
+        "look": "A woman in her twenties with dark hair in an updo, wearing a simple 1890s high-collar cotton blouse and dark skirt."
+      },
+      {
+        "tag": "[Victim Oyama]",
+        "look": "A Japanese woman in her twenties with dark hair pinned back, wearing a modest 1890s Victorian blouse."
+      },
+      {
+        "tag": "[Detective]",
+        "look": "A middle-aged man with a neat mustache, wearing an 1890s wool vest, dark coat, and bowler hat."
+      },
+      {
+        "tag": "[Informant]",
+        "look": "A disheveled man in his thirties with unruly brown hair, wearing a worn 1890s workman shirt and suspenders."
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "Would a drunken confession in a crowded tavern finally solve the crimes?",
+        "image_prompt": "[Informant] sits alone at a wooden table in an 1890s saloon, looking warily over his shoulder under dim gaslight."
+      },
+      {
+        "narration": "In late eighteen ninety-four in Denver, Colorado, three women lost their lives within ten weeks.",
+        "image_prompt": "[Detective] stands alone on a cobblestone Denver street corner at dusk, holding a notebook beneath an iron streetlamp."
+      },
+      {
+        "narration": "The patron named a French carpenter, but once arrested, that suspect accused the informant right back.",
+        "image_prompt": "[Informant] sits alone inside a dimly lit brick holding cell, staring pensively toward an iron-barred window."
+      },
+      {
+        "narration": "Investigators then focused on Richard Demady, the partner of the first victim, placing him on trial.",
+        "image_prompt": "[Detective] inspects a stack of handwritten legal documents laid out on a polished wooden desk in an 1890s office."
+      },
+      {
+        "narration": "Prosecutors presented forty-five witnesses, but the jury delivered an acquittal, and the man departed for Brazil.",
+        "image_prompt": "An empty 1890s wooden courtroom witness box bathed in soft morning light filtering through tall arched windows."
+      },
+      {
+        "narration": "Four years later, in October eighteen ninety-eight, a local medium who claimed psychic visions was found deceased.",
+        "image_prompt": "A quiet Victorian parlor apartment with drawn curtains and a round wooden table draped in dark velvet."
+      },
+      {
+        "narration": "In nineteen zero three, another victim was discovered on Market Street, ending all hope of answers.",
+        "image_prompt": "An empty Denver brick residential street at midnight in the nineteen hundreds, lined with glowing gas lamps."
+      },
+      {
+        "narration": "No suspect was ever convicted, and the identity of the culprit remains an open mystery today.",
+        "image_prompt": "[Detective] walks alone down a misty city alleyway, his back turned as evening shadows fall."
+      }
+    ],
+    "caption": "A tavern confession sparked new hope, but the truth remained hidden. Who do you think was behind it?",
+    "hashtags": [
+      "denver",
+      "coldcase",
+      "history"
+    ]
+  },
+  "wikipedia_title": "Denver Strangler",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Denver_Strangler"
+}
