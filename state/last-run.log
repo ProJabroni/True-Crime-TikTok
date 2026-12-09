@@ -31,56 +31,41 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Part 1 of Denver Strangler never reached TikTok, so its Part 2 is dropped.
-Looking in Category:Murder in the United States
-  1105 unused articles
-Trying: 2019 Poway synagogue shooting
-  not the right kind of case (Category:Christian terrorist incidents in the 2010s), skipping
-Trying: Murder in United States law
-  script written by gemini-3.8-flash
-  skipped by writer: The article is an overview of legal definitions and statutes regarding homicide in the United States, not an account of a specific real criminal case.
-Trying: Murder of Nubia Barahona
-  case involves sexual violence or child victims (Category:Child abuse resulting in death), skipping
-Trying: 2021 Boulder shooting
-  script written by gemini-3.8-flash
-  7 scenes, 120 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (503), retrying
-  script written by gemini-3.8-flash
-  8 scenes, 129 words, first half is missing the place
-  asking for a rewrite
-  script written by gemini-3.8-flash
-  7 scenes, 124 words, first half is missing the place
-  asking for a rewrite
-  long case: telling it in two parts
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash failed: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
-  script written by gemini-3.6-flash
-  8 scenes, 127 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  script written by gemini-3.8-flash
-  8 scenes, 119 words
-Making video: Standstill at King Soopers (2021 Boulder shooting)
+Cloudflare's free allowance is not available right now; using the local picture generator.
+Making Part 2 of 2021 Boulder shooting
+Making video: Justice After Years of Delays (2021 Boulder shooting)
   picture 1/8
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
+  loading the local picture generator (first time takes a few minutes)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+
+The config attributes {'skip_prk_steps': True} were passed to LCMScheduler, but are not expected and will be ignored. Please verify your scheduler_config.json configuration file.
+No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (98 > 77). Running this sequence through the model will result in indexing errors
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 2/8
-  picture has lettering on it (3 spots), making another
-  picture has lettering on it (9 spots), making another
-  painted over 4 bits of lettering
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', limited color palette , bold ink outlines , flat colors , no text']
   picture 3/8
-  picture has lettering on it (1 spots), making another
   picture 4/8
   picture 5/8
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 6/8
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['empty space , limited color palette , bold ink outlines , flat colors , no text']
   picture 7/8
   picture 8/8
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['one focal point , plain background , empty space , limited color palette , bold ink outlines , flat colors , no text']
   narrating
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
@@ -95,11 +80,10 @@ Making video: Standstill at King Soopers (2021 Boulder shooting)
   rendering scene 7/8
   rendering scene 8/8
   background music added
-Video ready: 72.0 seconds, 12.1 MB
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
+Video ready: 67.1 seconds, 11.0 MB
+  waiting for GitHub Pages (200)
+  waiting for GitHub Pages (200)
 Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-09-2021-boulder-shooting.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Fri Dec 18, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b18ab55ee4647a4ea4296f1).
+Booking it for Sat Dec 19, 07:00PM New York time.
+Buffer could not create the post: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.

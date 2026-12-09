@@ -719,5 +719,15 @@
     "buffer_post": "6b18ab55ee4647a4ea4296f1",
     "ai_label": true,
     "due_at": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Justice After Years of Delays (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/2021_Boulder_shooting",
+    "seconds": 67.1,
+    "part": 2,
+    "status": "Buffer error",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-09-2021-boulder-shooting.mp4",
+    "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
   }
 ]
