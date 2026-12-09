@@ -1,73 +1,67 @@
 {
   "script": {
     "skip": false,
-    "title": "The Unsolved Denver Market Street Mystery",
+    "title": "Justice After Years of Delays",
     "setting": {
       "country": "United States",
-      "place": "Denver, Colorado",
-      "era": "1890s",
-      "when": "September 3, 1894",
-      "where": "Denver, Colorado"
+      "place": "Boulder, Colorado",
+      "era": "2021"
     },
     "characters": [
       {
-        "tag": "[Victim Tapper]",
-        "look": "A woman in her twenties with dark hair in an updo, wearing a simple 1890s high-collar cotton blouse and dark skirt."
+        "tag": "[Officer]",
+        "look": "a male police officer in his forties with short dark hair, wearing a modern dark blue American police uniform"
       },
       {
-        "tag": "[Victim Oyama]",
-        "look": "A Japanese woman in her twenties with dark hair pinned back, wearing a modest 1890s Victorian blouse."
+        "tag": "[Suspect]",
+        "look": "a young man in his early twenties with short dark hair and a beard, wearing a dark short-sleeved shirt"
       },
       {
         "tag": "[Detective]",
-        "look": "A middle-aged man with a neat mustache, wearing an 1890s wool vest, dark coat, and bowler hat."
-      },
-      {
-        "tag": "[Informant]",
-        "look": "A disheveled man in his thirties with unruly brown hair, wearing a worn 1890s workman shirt and suspenders."
+        "look": "a male investigator in his forties with short hair, wearing a navy windbreaker jacket"
       }
     ],
     "scenes": [
       {
-        "narration": "Would a drunken confession in a crowded tavern finally solve the crimes?",
-        "image_prompt": "[Informant] sits alone at a wooden table in an 1890s saloon, looking warily over his shoulder under dim gaslight."
+        "narration": "Would the supermarket attacker ever stand before a courtroom and face justice?",
+        "image_prompt": "[Suspect] sits quietly on a wooden bench against a plain white wall, staring downward in thought."
       },
       {
-        "narration": "In late eighteen ninety-four in Denver, Colorado, three women lost their lives within ten weeks.",
-        "image_prompt": "[Detective] stands alone on a cobblestone Denver street corner at dusk, holding a notebook beneath an iron streetlamp."
+        "narration": "After ten people lost their lives in Boulder, Colorado, on March twenty-second, twenty twenty-one, proceedings stalled.",
+        "image_prompt": "[Detective] stands outside a modern brick municipal building under an overcast sky, looking determined."
       },
       {
-        "narration": "The patron named a French carpenter, but once arrested, that suspect accused the informant right back.",
-        "image_prompt": "[Informant] sits alone inside a dimly lit brick holding cell, staring pensively toward an iron-barred window."
+        "narration": "For nearly two years, doctors evaluated Ahmad Al Aliwi Al-Issa at a state mental hospital.",
+        "image_prompt": "A wide exterior view of a quiet brick hospital facility surrounded by grass and distant mountains."
       },
       {
-        "narration": "Investigators then focused on Richard Demady, the partner of the first victim, placing him on trial.",
-        "image_prompt": "[Detective] inspects a stack of handwritten legal documents laid out on a polished wooden desk in an 1890s office."
+        "narration": "In October twenty twenty-three, a judge formally ruled that he was competent to stand trial.",
+        "image_prompt": "A polished wooden judge gavel resting beside an empty leather chair on an elevated courtroom bench."
       },
       {
-        "narration": "Prosecutors presented forty-five witnesses, but the jury delivered an acquittal, and the man departed for Brazil.",
-        "image_prompt": "An empty 1890s wooden courtroom witness box bathed in soft morning light filtering through tall arched windows."
+        "narration": "The defense entered a plea of not guilty by reason of insanity the following month.",
+        "image_prompt": "[Suspect] stands calmly inside a brightly lit modern courtroom beside a plain wooden table."
       },
       {
-        "narration": "Four years later, in October eighteen ninety-eight, a local medium who claimed psychic visions was found deceased.",
-        "image_prompt": "A quiet Victorian parlor apartment with drawn curtains and a round wooden table draped in dark velvet."
+        "narration": "Proceedings finally opened in September twenty twenty-four, where jurors weighed testimony over several intense weeks.",
+        "image_prompt": "[Detective] sits in the courtroom witness stand under bright lights, speaking calmly toward the room."
       },
       {
-        "narration": "In nineteen zero three, another victim was discovered on Market Street, ending all hope of answers.",
-        "image_prompt": "An empty Denver brick residential street at midnight in the nineteen hundreds, lined with glowing gas lamps."
+        "narration": "On September twenty-third, twenty twenty-four, the jury rejected the insanity defense and convicted him on all counts.",
+        "image_prompt": "An empty wooden jury box bathed in soft afternoon light inside an orderly modern courtroom."
       },
       {
-        "narration": "No suspect was ever convicted, and the identity of the culprit remains an open mystery today.",
-        "image_prompt": "[Detective] walks alone down a misty city alleyway, his back turned as evening shadows fall."
+        "narration": "He received ten consecutive life sentences without parole, ensuring he will never leave prison.",
+        "image_prompt": "[Suspect] walks alone down a quiet, brightly lit institutional corridor toward a closed heavy metal door."
       }
     ],
-    "caption": "A tavern confession sparked new hope, but the truth remained hidden. Who do you think was behind it?",
+    "caption": "After years of mental competency reviews, the supermarket trial finally concluded. Did justice prevail?",
     "hashtags": [
-      "denver",
-      "coldcase",
-      "history"
+      "boulder",
+      "colorado",
+      "truecrime"
     ]
   },
-  "wikipedia_title": "Denver Strangler",
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Denver_Strangler"
+  "wikipedia_title": "2021 Boulder shooting",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/2021_Boulder_shooting"
 }

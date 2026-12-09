@@ -31,49 +31,75 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Looking in Category:American serial killers
-  775 unused articles
-Trying: Denver Strangler
+Part 1 of Denver Strangler never reached TikTok, so its Part 2 is dropped.
+Looking in Category:Murder in the United States
+  1105 unused articles
+Trying: 2019 Poway synagogue shooting
+  not the right kind of case (Category:Christian terrorist incidents in the 2010s), skipping
+Trying: Murder in United States law
   script written by gemini-3.8-flash
-  7 scenes, 123 words
+  skipped by writer: The article is an overview of legal definitions and statutes regarding homicide in the United States, not an account of a specific real criminal case.
+Trying: Murder of Nubia Barahona
+  case involves sexual violence or child victims (Category:Child abuse resulting in death), skipping
+Trying: 2021 Boulder shooting
+  script written by gemini-3.8-flash
+  7 scenes, 120 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash busy (503), retrying
+  script written by gemini-3.8-flash
+  8 scenes, 129 words, first half is missing the place
+  asking for a rewrite
+  script written by gemini-3.8-flash
+  7 scenes, 124 words, first half is missing the place
+  asking for a rewrite
   long case: telling it in two parts
-  script written by gemini-3.8-flash
-  7 scenes, 120 words, first half is missing the place
+  Gemini gemini-3.8-flash busy (429), retrying
+  Gemini gemini-3.8-flash busy (429), retrying
+  Gemini gemini-3.8-flash busy (429), retrying
+  Gemini gemini-3.8-flash failed: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+  script written by gemini-3.6-flash
+  8 scenes, 127 words, first half is missing the place
   asking for a rewrite
+  Gemini gemini-3.8-flash busy (429), retrying
+  Gemini gemini-3.8-flash busy (429), retrying
   script written by gemini-3.8-flash
-  7 scenes, 120 words, first half is missing the place
-  asking for a rewrite
-  script written by gemini-3.8-flash
-  8 scenes, 124 words, first half is missing the place
-  asking for a rewrite
-Making video: Terror on Market Street in 1894 (Denver Strangler)
-  picture 1/7
-  picture 2/7
-  picture 3/7
-  picture has lettering on it (2 spots), making another
-  picture 4/7
-  picture 5/7
-  picture 6/7
+  8 scenes, 119 words
+Making video: Standstill at King Soopers (2021 Boulder shooting)
+  picture 1/8
+  picture 2/8
+  picture has lettering on it (3 spots), making another
+  picture has lettering on it (9 spots), making another
+  painted over 4 bits of lettering
+  picture 3/8
   picture has lettering on it (1 spots), making another
-  picture has lettering on it (2 spots), making another
-  picture has lettering on it (1 spots), making another
-  picture 7/7
-  picture has lettering on it (5 spots), making another
+  picture 4/8
+  picture 5/8
+  picture 6/8
+  picture 7/8
+  picture 8/8
   narrating
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
+  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
-  rendering scene 1/7
-  rendering scene 2/7
-  rendering scene 3/7
-  rendering scene 4/7
-  rendering scene 5/7
-  rendering scene 6/7
-  rendering scene 7/7
+  rendering scene 1/8
+  rendering scene 2/8
+  rendering scene 3/8
+  rendering scene 4/8
+  rendering scene 5/8
+  rendering scene 6/8
+  rendering scene 7/8
+  rendering scene 8/8
   background music added
-Video ready: 70.4 seconds, 14.2 MB
+Video ready: 72.0 seconds, 12.1 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-08-denver-strangler.mp4
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-09-2021-boulder-shooting.mp4
 Using Buffer TikTok channel: truecrimedaily001
 Booking it for Fri Dec 18, 07:00PM New York time.
-Buffer could not create the post: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.
+Queued in Buffer for TikTok (post 6b18ab55ee4647a4ea4296f1).
