@@ -1,0 +1,67 @@
+{
+  "script": {
+    "skip": false,
+    "title": "What triggered the explosion?",
+    "setting": {
+      "country": "Sweden",
+      "place": "Söderhamn",
+      "era": "1970s"
+    },
+    "characters": [
+      {
+        "tag": "[Suspect]",
+        "look": "a man in his sixties with thin grey hair, wearing a dark 1970s overcoat and wool trousers"
+      },
+      {
+        "tag": "[Victim 1]",
+        "look": "a woman in her sixties with styled brown hair, wearing a formal 1970s coat and dress"
+      },
+      {
+        "tag": "[Investigator]",
+        "look": "a man in his forties with short dark hair, wearing a 1970s Swedish police trench coat"
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "What triggered the explosion?",
+        "image_prompt": "[Investigator] kneels beside a destroyed building"
+      },
+      {
+        "narration": "On March first, nineteen seventy-one, in Söderhamn, Sweden, a tragic event occurred inside a courthouse.",
+        "image_prompt": "[Suspect] walks towards a courthouse"
+      },
+      {
+        "narration": "The police investigation found that twelve shots had been fired and a steel spring from the weapon was discovered.",
+        "image_prompt": "[Investigator] examines a steel spring"
+      },
+      {
+        "narration": "Bengtsson was detained on March third, nineteen seventy-one, and a crime scene investigation was completed.",
+        "image_prompt": "[Suspect] is led away in handcuffs"
+      },
+      {
+        "narration": "The trial began on August ninth, nineteen seventy-one, and Bengtsson was sentenced to institutional psychiatric care.",
+        "image_prompt": "[Suspect] stands in a courtroom"
+      },
+      {
+        "narration": "Bengtsson was also convicted of criminal possession of a weapon and ordered to pay damages to the estate of Cecilia Ekestang.",
+        "image_prompt": "[Investigator] looks at a gun"
+      },
+      {
+        "narration": "In nineteen seventy-five, a novel inspired by the courthouse crimes was published, leading to a debate about the ethics of the lawyer who wrote it.",
+        "image_prompt": "[Investigator] reads a book"
+      },
+      {
+        "narration": "The case ended with Bengtsson's conviction and the destruction of his property due to an explosion.",
+        "image_prompt": "[Investigator] stands in front of a destroyed building"
+      }
+    ],
+    "caption": "What do you think about the outcome of this case?",
+    "hashtags": [
+      "soderhamncourthousemurders",
+      "sweden",
+      "seventies"
+    ]
+  },
+  "wikipedia_title": "1971 Söderhamn courthouse murders",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/1971_S%C3%B6derhamn_courthouse_murders"
+}

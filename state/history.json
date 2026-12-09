@@ -729,5 +729,15 @@
     "status": "Buffer error",
     "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-09-2021-boulder-shooting.mp4",
     "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  },
+  {
+    "date": "2026-12-09",
+    "title": "A Courthouse Dispute Turns Fatal (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/1971_S%C3%B6derhamn_courthouse_murders",
+    "seconds": 74.8,
+    "part": 1,
+    "status": "Buffer error",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-09-1971-s-derhamn-courthouse-murders.mp4",
+    "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
   }
 ]
