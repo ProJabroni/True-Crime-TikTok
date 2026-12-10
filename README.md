@@ -49,6 +49,11 @@ centre of the story (victim, suspect or investigator), judged from the article; 
 tell it through her. Mass shootings and attacks are skipped. Every single video has a clear beginning,
 middle and end, and the opening question is about what the video answers, without giving it away.
 
+**Which pictures show people**: almost every picture is a place or an object with nobody in it. One
+picture shows the main character, while the narrator describes them, and if police come into the story
+there can be one zoomed-out shot with small, distant officers. Nobody ever looks at the camera. Gemini's
+look at each picture counts the people and checks where they face, and remakes it if it's wrong.
+
 **Pictures** stay in the simple comic style: the style leads the picture prompt, and Gemini's look at
 each picture also checks it isn't photo-like; if it is, it's remade.
 

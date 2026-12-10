@@ -255,7 +255,7 @@ Otherwise return JSON exactly like:
   "setting": { "when": "the date the story begins, as exact as the article gives it, always with the year", "where": "the town or city plus state or country where it happened" },
   "setting": { "country": "...", "place": "...", "era": "..." },
   "characters": [ { "tag": "[Victim]", "look": "..." } ],
-  "scenes": [ { "narration": "...", "image_prompt": "..." } ],
+  "scenes": [ { "narration": "...", "shot": "place", "image_prompt": "..." } ],
   "caption": "...",
   "hashtags": ["..."]
 }
@@ -265,9 +265,10 @@ Otherwise return JSON exactly like:
 - Total narration {words_min} to {words_max} words. Short spoken sentences. No emojis, no stage directions.
 - NEVER use digits in narration. Spell out every number, date, year, time and amount exactly as a narrator says it: "August thirty-first, nineteen eighty-five", "the third of March", "seven thirty in the evening", "twenty-three years old", "one point five million dollars".
 - setting: where and when the case happened, from the article: country (e.g. "Germany"), place (city or region, e.g. "a village near Munich, Bavaria") and era (e.g. "1940s"). Every picture is drawn in this setting.
-- characters: the 2 to 5 key people in the story (victim, suspect, detective, witness, family member...). tag is a short role in square brackets, e.g. "[Victim]", "[Detective]", "[Suspect]". look is a fixed visual description used in every picture: gender, approximate age, build, hair, and clothing typical of the era and place (e.g. "a woman in her twenties with shoulder-length brown hair, wearing a 1970s denim jacket and flared jeans"). Do not try to describe the real person's actual face; these are illustrated characters.
+- characters: the main character of the story (and, if police appear, "[Police]"), at most 3. tag is a short role in square brackets, e.g. "[Victim]", "[Detective]", "[Suspect]". look is a fixed visual description used in every picture: gender, approximate age, build, hair, and clothing typical of the era and place (e.g. "a woman in her twenties with shoulder-length brown hair, wearing a 1970s denim jacket and flared jeans"). Do not try to describe the real person's actual face; these are illustrated characters.
 - Use the [Tag] form ONLY inside image_prompt. In narration, title and caption, write normally (names or "the detective").
-- image_prompt: ONE bright, clear, SIMPLE illustrated picture for that moment (the art style is added automatically). Less is more: in most scenes show just one thing (one person, one object or one place) against a plain, uncluttered background, like a single key, a lit window at night, a car on an empty road, a face in shadow, a closed door. Keep each image_prompt under 25 words and never list many objects. Each picture shows AT MOST ONE PERSON: a single character, alone in the frame. Never two or more people, no groups, crowds or bystanders; when a moment involves several people, show just the most important one, or the place or an object. Most scenes should SHOW one of the characters, referred to ONLY by their tag (e.g. "[Detective] kneels beside a car on a rainy roadside, looking at the ground"), doing what the story says at that moment, with the setting, era, time of day and camera angle. Never put a real person's name in image_prompt. Show people alive and in ordinary or tense moments only: never violence, attacks, guns, knives or any weapon (not even on a table or as evidence), bullets or casings, blood, injuries, bodies or crime-scene remains; for those moments show the place, a detail, or the investigators instead. Never show a child in danger. Everything in the picture must fit the real country and era of the case: local architecture, streets, transport (horse-drawn carriages before about 1900, never cars), lighting, police uniforms, courtrooms and clothing (e.g. a German case gets German buildings, German police and a German courtroom, never American ones). Never show flags. Avoid anything that normally carries writing: signs, shop fronts, newspapers, documents, screens, license plates, badges, posters, uniforms with lettering.
+- shot: what kind of picture the scene gets. Almost every scene is "place": the setting or an object with NO PEOPLE AT ALL (no figures, silhouettes, hands, faces, reflections or shadows of people), e.g. a lit window on a quiet street at night, an empty courtroom, a car on an empty country road, a farmhouse porch at dusk, a single key on a table. EXACTLY ONE scene is "subject": the main character, alone, in the scene whose narration introduces and describes them (who they were). AT MOST ONE scene is "police", and only if police or investigators come into the story: a zoomed-out wide view of the place with a few small, distant officers seen from behind or far away. The hook (scene 1) is always "place".
+- image_prompt: ONE bright, clear, SIMPLE illustrated picture for that moment (the art style is added automatically). Less is more: one place or one object against a plain, uncluttered background. Keep each image_prompt under 25 words and never list many objects. A "place" image_prompt never mentions a person or a tag. The "subject" image_prompt shows only that character, by their tag (e.g. "[Victim] stands at a window, seen in profile, looking out at the street"). Nobody shown ever looks at the viewer or camera: always in profile, from behind, or looking off to the side. Never put a real person's name in image_prompt. Show people alive and in ordinary or tense moments only: never violence, attacks, guns, knives or any weapon (not even on a table or as evidence), bullets or casings, blood, injuries, bodies or crime-scene remains; for those moments show the place, a detail, or the investigators instead. Never show a child in danger. Everything in the picture must fit the real country and era of the case: local architecture, streets, transport (horse-drawn carriages before about 1900, never cars), lighting, police uniforms, courtrooms and clothing (e.g. a German case gets German buildings, German police and a German courtroom, never American ones). Never show flags. Avoid anything that normally carries writing: signs, shop fronts, newspapers, documents, screens, license plates, badges, posters, uniforms with lettering.
 - title, caption and hashtags follow the same language rules. caption: under 150 characters, intriguing, no spoilers, and it MUST end with a short question to the viewer that invites comments, e.g. "Who do you think did it?", "Would you have trusted him?", "Should this case be reopened?". hashtags: 2 or 3 specific to this case (e.g. unsolved, coldcase, the city or country, the era), lowercase, without the # sign."""
 
 
@@ -525,7 +526,7 @@ def part2_brief(part1):
 
 
 FEMALE_FOCUS = ("The woman at the centre of this case (the victim, the suspect or the investigator) is the main "
-                "character: tell the story through her, and show her in the pictures.")
+                "character: tell the story through her, and she is the person in the 'subject' picture.")
 PRONOUNS_F = re.compile(r"\b(she|her|hers|herself)\b", re.I)
 PRONOUNS_M = re.compile(r"\b(he|him|his|himself)\b", re.I)
 
@@ -683,11 +684,40 @@ def setting_parts(setting):
     return prefix, era_details(era_year(era), country)
 
 
-def picture_prompt(scene_prompt, characters, setting):
-    """Final picture prompt: setting and era first (models weigh the start most), one person, period details."""
+SHOT_WORDS = {
+    "place": "an empty scene with no people at all, nobody in sight, no figures",
+    "subject": "a single figure alone, seen in profile or from behind, looking away from the viewer, not at the camera",
+    "police": "a wide establishing shot from far away, a few tiny distant police officers seen from behind, "
+              "faces not visible, not looking at the camera",
+}
+
+
+def normalize_shots(scenes):
+    """Most pictures are places with no people; one shows the main character; at most one is a wide police shot."""
+    for sc in scenes:
+        shot = str(sc.get("shot") or "place").strip().lower()
+        sc["shot"] = shot if shot in SHOT_WORDS else "place"
+    scenes[0]["shot"] = "place"  # the hook
+    for kind in ("subject", "police"):
+        found = [i for i, sc in enumerate(scenes) if sc["shot"] == kind]
+        for i in found[1:]:
+            scenes[i]["shot"] = "place"
+    if not any(sc["shot"] == "subject" for sc in scenes):  # writer forgot: first scene that shows a person
+        first = next((i for i, sc in enumerate(scenes[1:], 1)
+                      if sc["shot"] == "place" and re.search(r"\[[^\]]{1,30}\]", sc["image_prompt"])), None)
+        if first is not None:
+            scenes[first]["shot"] = "subject"
+    for sc in scenes:
+        if sc["shot"] == "place":  # no people: drop any person the writer put in anyway
+            sc["image_prompt"] = re.sub(r"\[[^\]]{1,30}\]\s*", "", sc["image_prompt"]).strip(" ,")
+    return scenes
+
+
+def picture_prompt(scene_prompt, characters, setting, shot="place"):
+    """Final picture prompt: setting and era first (models weigh the start most), the shot type, period details."""
     prefix, details = setting_parts(setting)
-    scene = expand_characters(scene_prompt, characters)
-    parts = [prefix, scene, details]
+    scene = expand_characters(scene_prompt, characters) if shot != "place" else scene_prompt
+    parts = [prefix, scene, SHOT_WORDS.get(shot, SHOT_WORDS["place"]), details]
     return ". ".join(x.strip().rstrip(".") for x in parts if x and x.strip())
 
 
@@ -697,10 +727,6 @@ def expand_characters(prompt, characters):
     tags = list(dict.fromkeys(re.findall(r"\[[^\]]{1,30}\]", prompt)))
     for extra in tags[1:]:
         prompt = re.sub(r"\s*(?:,|\band\b|\bwith\b|\bwhile\b)?\s*" + re.escape(extra), "", prompt)
-    if tags:
-        prompt += ", a single figure alone, empty surroundings"
-    else:
-        prompt += ", empty surroundings"
     for ch in characters or []:
         tag, look = str(ch.get("tag", "")).strip(), str(ch.get("look", "")).strip()
         if tag and look:
@@ -757,14 +783,16 @@ def _parse_boxes(text, w, h):
 
 
 LOOKS_LIKE_PHOTO = None  # set by each vision look: did the picture come out photo-realistic?
+PEOPLE_SEEN = None       # ...how many people are in it
+FACING_VIEWER = None     # ...is anyone looking at the camera
 
 
 def vision_text_boxes(path):
     """Ask Gemini (vision) where any lettering is, including garbled or partial letters that OCR can't read.
     Returns a list of (left, top, width, height) pixel boxes, [] if clean, or None if it couldn't tell
     (then OCR alone decides for this picture). Gives up for the run only after several failures in a row."""
-    global _VISION_FAILS, LOOKS_LIKE_PHOTO
-    LOOKS_LIKE_PHOTO = None
+    global _VISION_FAILS, LOOKS_LIKE_PHOTO, PEOPLE_SEEN, FACING_VIEWER
+    LOOKS_LIKE_PHOTO = PEOPLE_SEEN = FACING_VIEWER = None
     if not (GEMINI_KEY and CFG.get("vision_text_check", True)) or _VISION_FAILS >= 2:
         return None
     from PIL import Image
@@ -772,9 +800,11 @@ def vision_text_boxes(path):
     prompt = ("This should be a flat comic-book drawing. 1) Find ANY text in it: letters, words, numbers, signs, "
               "labels, logos, license plates, writing on paper or screens, even if garbled, partial, tiny or fake. "
               "2) Say whether it looks like a photograph or a photo-realistic 3D render instead of a drawing with "
-              'ink outlines and flat colors. Reply with JSON only, exactly like '
-              '{"boxes": [[ymin, xmin, ymax, xmax]], "photo": false}, coordinates normalized 0-1000, one box per '
-              'text area; "boxes": [] if there is no text at all.')
+              "ink outlines and flat colors. 3) Count the people or human figures in it, including tiny distant "
+              "ones, silhouettes, faces in windows and reflections. 4) Say whether any person's face is turned "
+              "toward the viewer, looking out of the picture at us. Reply with JSON only, exactly like "
+              '{"boxes": [[ymin, xmin, ymax, xmax]], "photo": false, "people": 0, "facing_viewer": false}, '
+              'coordinates normalized 0-1000, one box per text area; "boxes": [] if there is no text at all.')
     body = {"contents": [{"role": "user", "parts": [
                 {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(path.read_bytes()).decode()}},
                 {"text": prompt}]}],
@@ -808,6 +838,9 @@ def vision_text_boxes(path):
                 break
             _VISION_FAILS = 0
             LOOKS_LIKE_PHOTO = bool(re.search(r'"photo"\s*:\s*true', text, re.I))
+            m = re.search(r'"people"\s*:\s*(\d+)', text)
+            PEOPLE_SEEN = int(m.group(1)) if m else None
+            FACING_VIEWER = bool(re.search(r'"facing_viewer"\s*:\s*true', text, re.I))
             time.sleep(CFG.get("vision_pause", 2))
             return boxes
     _VISION_FAILS += 1
@@ -854,7 +887,7 @@ def remove_lettering(path, boxes):
         log(f"  blurred {len(boxes)} bits of lettering")
 
 
-def make_image(prompt, path, seed):
+def make_image(prompt, path, seed, shot="place"):
     """Make a picture with no lettering: check every try (OCR + Gemini vision), remake up to `text_retries`
     times, keep the cleanest, then paint over whatever lettering is left."""
     best = None
@@ -864,17 +897,23 @@ def make_image(prompt, path, seed):
         make_image_once(prompt, tmp, seed + attempt * 101)
         boxes = lettering_boxes(tmp)
         photo = LOOKS_LIKE_PHOTO is True  # must stay the comic style, never a photo look
+        people = PEOPLE_SEEN or 0
+        wrong_people = (shot == "place" and people > 0) or (shot == "subject" and people > 1)
+        facing = FACING_VIEWER is True and shot != "place"
         area = sum(bw * bh for _, _, bw, bh in boxes)
-        if best is None or (photo, area) < best[0]:
-            best = ((photo, area), tmp, boxes)
+        if best is None or (photo, wrong_people, facing, area) < best[0]:
+            best = ((photo, wrong_people, facing, area), tmp, boxes)
         # The slow on-GitHub generator gets one retry at most.
         retries = CFG.get("text_retries", 3) if CF_AVAILABLE else min(1, CFG.get("text_retries", 3))
-        if (not boxes and not photo) or attempt >= retries:
+        if (not boxes and not photo and not wrong_people and not facing) or attempt >= retries:
             if boxes:
                 log("  every try had some lettering; keeping the cleanest and painting it out")
             break
         attempt += 1
         log("  picture looks like a photo, not a comic drawing; making another" if photo else
+            f"  picture should have no people but shows {people}; making another" if wrong_people and shot == "place" else
+            f"  picture shows {people} people instead of one; making another" if wrong_people else
+            "  someone in the picture is looking at the camera; making another" if facing else
             f"  picture has lettering on it ({len(boxes)} spots), making another")
     best[1].replace(path)
     if best[2]:
@@ -1359,11 +1398,13 @@ def main():
     log(f"Making video: {script.get('title')} ({real_title})")
     seed = random.randint(1, 10**8)
     scenes = []
+    normalize_shots(script["scenes"])
+    log("  pictures: " + ", ".join(sc["shot"] for sc in script["scenes"]))
     for i, s in enumerate(script["scenes"]):
-        log(f"  picture {i + 1}/{len(script['scenes'])}")
+        log(f"  picture {i + 1}/{len(script['scenes'])} ({s['shot']})")
         image = WORK / f"scene_{i:02d}.jpg"
-        make_image(picture_prompt(s["image_prompt"], script.get("characters"), script.get("setting")),
-                   image, seed + i * 10)
+        make_image(picture_prompt(s["image_prompt"], script.get("characters"), script.get("setting"), s["shot"]),
+                   image, seed + i * 10, s["shot"])
         sfx = str(s.get("sfx") or "").strip().upper()[:20] if CFG.get("sfx", False) else ""
         scenes.append({"narration": s["narration"], "sfx": sfx, "image": image})
     log("  narrating")
