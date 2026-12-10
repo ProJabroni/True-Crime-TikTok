@@ -7,7 +7,7 @@
     "buffer_post": "6acedf9eb610c3011f9803c3",
     "buffer_status": "sent",
     "sent_at": "2026-10-14T10:01:47.793Z",
-    "metrics_updated": "2026-12-01T02:15:02.793Z",
+    "metrics_updated": "2026-12-04T17:06:03.070Z",
     "metrics": {
       "reactions": 0,
       "comments": 0,
@@ -47,7 +47,7 @@
     "buffer_post": "6ad12b9ad27a77f8514d983f",
     "buffer_status": "sent",
     "sent_at": "2026-10-15T23:01:28.273Z",
-    "metrics_updated": "2026-12-01T02:15:02.975Z",
+    "metrics_updated": "2026-12-08T09:56:09.707Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
@@ -67,16 +67,16 @@
     "buffer_post": "6ad27e05346e510ac44f50c4",
     "buffer_status": "sent",
     "sent_at": "2026-10-16T23:01:11.480Z",
-    "metrics_updated": "2026-12-01T02:15:02.924Z",
+    "metrics_updated": "2026-12-08T09:56:09.686Z",
     "metrics": {
       "reactions": 5,
       "comments": 0,
-      "engagementRate": 3.13,
-      "views": 160,
+      "engagementRate": 3.11,
+      "views": 161,
       "shares": 0,
-      "reach": 141,
-      "totalTimeWatched": 68.68,
-      "averageTimeWatched": 23.41
+      "reach": 143,
+      "totalTimeWatched": 68.78,
+      "averageTimeWatched": 23.19
     }
   },
   {
@@ -99,12 +99,12 @@
     "buffer_post": "6ad3dbb40b0d72757af2e188",
     "buffer_status": "sent",
     "sent_at": "2026-10-18T23:02:29.312Z",
-    "metrics_updated": "2026-12-01T02:15:02.965Z",
+    "metrics_updated": "2026-12-08T09:56:09.884Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.9,
-      "views": 111,
+      "engagementRate": 0.89,
+      "views": 112,
       "shares": 0,
       "reach": 109,
       "totalTimeWatched": 39.32,
@@ -119,12 +119,12 @@
     "buffer_post": "6ad684624d4b4350314f7670",
     "buffer_status": "sent",
     "sent_at": "2026-10-19T23:02:26.488Z",
-    "metrics_updated": "2026-12-01T02:15:02.803Z",
+    "metrics_updated": "2026-12-08T09:56:09.790Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 2.7,
-      "views": 148,
+      "engagementRate": 2.68,
+      "views": 149,
       "shares": 0,
       "reach": 144,
       "totalTimeWatched": 32.52,
@@ -139,12 +139,12 @@
     "buffer_post": "6ad7c67f3a8f826b37f9b751",
     "buffer_status": "sent",
     "sent_at": "2026-10-20T23:02:02.287Z",
-    "metrics_updated": "2026-12-01T02:15:02.920Z",
+    "metrics_updated": "2026-12-08T09:56:09.881Z",
     "metrics": {
       "reactions": 6,
       "comments": 0,
-      "engagementRate": 4.08,
-      "views": 147,
+      "engagementRate": 4.05,
+      "views": 148,
       "shares": 0,
       "reach": 133,
       "totalTimeWatched": 64.42,
@@ -159,16 +159,16 @@
     "buffer_post": "6ad918a9199855ce0d3cb84e",
     "buffer_status": "sent",
     "sent_at": "2026-10-21T23:01:24.194Z",
-    "metrics_updated": "2026-12-01T02:15:02.893Z",
+    "metrics_updated": "2026-12-08T09:56:09.638Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 2.86,
-      "views": 140,
+      "engagementRate": 2.68,
+      "views": 149,
       "shares": 0,
-      "reach": 127,
-      "totalTimeWatched": 46.53,
-      "averageTimeWatched": 19.52
+      "reach": 134,
+      "totalTimeWatched": 47.23,
+      "averageTimeWatched": 18.4
     }
   },
   {
@@ -179,16 +179,16 @@
     "buffer_post": "6ada698480b62e6575035058",
     "buffer_status": "sent",
     "sent_at": "2026-10-22T23:02:02.249Z",
-    "metrics_updated": "2026-12-01T02:15:02.962Z",
+    "metrics_updated": "2026-12-08T09:56:09.724Z",
     "metrics": {
       "reactions": 2,
       "comments": 0,
-      "engagementRate": 1.3,
-      "views": 154,
+      "engagementRate": 1.28,
+      "views": 156,
       "shares": 0,
-      "reach": 136,
-      "totalTimeWatched": 38.28,
-      "averageTimeWatched": 14.72
+      "reach": 137,
+      "totalTimeWatched": 38.3,
+      "averageTimeWatched": 14.64
     }
   },
   {
@@ -199,16 +199,16 @@
     "buffer_post": "6adbc86be4be8a4d86259a41",
     "buffer_status": "sent",
     "sent_at": "2026-10-23T23:01:20.042Z",
-    "metrics_updated": "2026-12-01T02:15:02.738Z",
+    "metrics_updated": "2026-12-08T09:56:09.888Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 1.34,
-      "views": 372,
+      "engagementRate": 1.28,
+      "views": 391,
       "shares": 1,
-      "reach": 242,
-      "totalTimeWatched": 189.63,
-      "averageTimeWatched": 29.94
+      "reach": 252,
+      "totalTimeWatched": 191.22,
+      "averageTimeWatched": 28.68
     }
   },
   {
@@ -219,16 +219,16 @@
     "buffer_post": "6add0f5c8b3d437ddcd72a62",
     "buffer_status": "sent",
     "sent_at": "2026-10-25T23:02:31.477Z",
-    "metrics_updated": "2026-12-01T02:15:02.604Z",
+    "metrics_updated": "2026-12-08T09:56:09.698Z",
     "metrics": {
       "reactions": 3,
       "comments": 0,
-      "engagementRate": 6.98,
-      "views": 43,
+      "engagementRate": 6.38,
+      "views": 47,
       "shares": 0,
-      "reach": 41,
-      "totalTimeWatched": 20.23,
-      "averageTimeWatched": 27.59
+      "reach": 44,
+      "totalTimeWatched": 20.4,
+      "averageTimeWatched": 24.48
     }
   },
   {
@@ -239,7 +239,7 @@
     "buffer_post": "6adfb999a72c078abdb72fac",
     "buffer_status": "sent",
     "sent_at": "2026-10-26T23:03:11.116Z",
-    "metrics_updated": "2026-12-01T02:15:02.771Z",
+    "metrics_updated": "2026-12-08T09:56:09.769Z",
     "metrics": {
       "reactions": 2,
       "comments": 0,
@@ -259,7 +259,7 @@
     "buffer_post": "6ae105fae8126ef614216437",
     "buffer_status": "sent",
     "sent_at": "2026-10-27T23:01:55.888Z",
-    "metrics_updated": "2026-12-01T02:15:02.712Z",
+    "metrics_updated": "2026-12-08T09:56:09.715Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
@@ -279,7 +279,7 @@
     "buffer_post": "6ae2574844c308f29b5373fd",
     "buffer_status": "sent",
     "sent_at": "2026-10-28T23:02:40.367Z",
-    "metrics_updated": "2026-12-01T02:15:02.736Z",
+    "metrics_updated": "2026-12-08T09:56:09.677Z",
     "metrics": {
       "reactions": 2,
       "comments": 0,
@@ -299,16 +299,16 @@
     "buffer_post": "6ae3aa6674dca2a545c5088a",
     "buffer_status": "sent",
     "sent_at": "2026-10-29T23:01:12.717Z",
-    "metrics_updated": "2026-12-01T02:15:03.186Z",
+    "metrics_updated": "2026-12-08T09:56:09.773Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 3.15,
-      "views": 127,
+      "engagementRate": 3.03,
+      "views": 132,
       "shares": 0,
-      "reach": 112,
-      "totalTimeWatched": 33.18,
-      "averageTimeWatched": 15.55
+      "reach": 114,
+      "totalTimeWatched": 33.3,
+      "averageTimeWatched": 15.14
     }
   },
   {
@@ -319,16 +319,16 @@
     "buffer_post": "6ae4fc69189147209396c5ff",
     "buffer_status": "sent",
     "sent_at": "2026-10-30T23:01:24.034Z",
-    "metrics_updated": "2026-12-01T02:15:02.768Z",
+    "metrics_updated": "2026-12-08T09:56:09.702Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
       "engagementRate": 0.81,
-      "views": 123,
+      "views": 124,
       "shares": 0,
-      "reach": 112,
-      "totalTimeWatched": 32.03,
-      "averageTimeWatched": 15.5
+      "reach": 113,
+      "totalTimeWatched": 32.18,
+      "averageTimeWatched": 15.45
     }
   },
   {
@@ -339,16 +339,16 @@
     "buffer_post": "6ae64ac5f0984eef332b6df0",
     "buffer_status": "sent",
     "sent_at": "2026-11-02T00:02:33.352Z",
-    "metrics_updated": "2026-12-01T12:48:34.457Z",
+    "metrics_updated": "2026-12-08T09:56:09.719Z",
     "metrics": {
       "reactions": 2,
       "comments": 0,
-      "engagementRate": 1.32,
-      "views": 151,
+      "engagementRate": 1.2,
+      "views": 166,
       "shares": 0,
-      "reach": 131,
-      "totalTimeWatched": 63.52,
-      "averageTimeWatched": 24.27
+      "reach": 149,
+      "totalTimeWatched": 64.87,
+      "averageTimeWatched": 22.89
     }
   },
   {
@@ -359,7 +359,7 @@
     "buffer_post": "6ae8f0be85630a54c7af4d30",
     "buffer_status": "sent",
     "sent_at": "2026-11-03T00:10:21.794Z",
-    "metrics_updated": "2026-12-02T11:49:39.481Z",
+    "metrics_updated": "2026-12-08T09:56:09.694Z",
     "metrics": {
       "reactions": 3,
       "comments": 0,
@@ -379,16 +379,16 @@
     "buffer_post": "6aea42cb52391758e2e92c6f",
     "buffer_status": "sent",
     "sent_at": "2026-11-04T00:02:08.403Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-08T09:56:09.746Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 1,
-      "views": 100,
+      "engagementRate": 0.96,
+      "views": 104,
       "shares": 0,
-      "reach": 96,
-      "totalTimeWatched": 36.15,
-      "averageTimeWatched": 21.26
+      "reach": 99,
+      "totalTimeWatched": 36.43,
+      "averageTimeWatched": 20.82
     }
   },
   {
@@ -399,16 +399,16 @@
     "buffer_post": "6aeb9518565fb498f4315608",
     "buffer_status": "sent",
     "sent_at": "2026-11-05T00:02:19.996Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-08T09:56:09.690Z",
     "metrics": {
       "reactions": 2,
       "comments": 1,
-      "engagementRate": 2.75,
-      "views": 109,
+      "engagementRate": 2.7,
+      "views": 111,
       "shares": 0,
       "reach": 96,
-      "totalTimeWatched": 63.57,
-      "averageTimeWatched": 33.46
+      "totalTimeWatched": 64.95,
+      "averageTimeWatched": 32.48
     }
   },
   {
@@ -419,7 +419,7 @@
     "buffer_post": "6aece6d9be5773ab370777c0",
     "buffer_status": "sent",
     "sent_at": "2026-11-06T00:02:47.072Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-08T09:56:09.780Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
@@ -439,16 +439,16 @@
     "buffer_post": "6aee35a2d6bbae6fa145a3fb",
     "buffer_status": "sent",
     "sent_at": "2026-11-07T00:01:37.686Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-08T09:56:09.753Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.5,
-      "views": 202,
+      "engagementRate": 0.47,
+      "views": 214,
       "shares": 0,
       "reach": 182,
-      "totalTimeWatched": 147.52,
-      "averageTimeWatched": 44.26
+      "totalTimeWatched": 147.68,
+      "averageTimeWatched": 42.4
     }
   },
   {
@@ -459,16 +459,16 @@
     "buffer_post": "6aef86cad6bbae6fa1ab7389",
     "buffer_status": "sent",
     "sent_at": "2026-11-09T00:02:29.700Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-08T09:56:09.626Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 3.15,
-      "views": 127,
+      "engagementRate": 3.13,
+      "views": 128,
       "shares": 0,
-      "reach": 120,
+      "reach": 121,
       "totalTimeWatched": 52.67,
-      "averageTimeWatched": 24.12
+      "averageTimeWatched": 23.94
     }
   },
   {
@@ -479,16 +479,16 @@
     "buffer_post": "6af22d1aee5eb299379c2808",
     "buffer_status": "sent",
     "sent_at": "2026-11-10T00:01:53.259Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.72,
-      "views": 138,
+      "engagementRate": 0.7,
+      "views": 143,
       "shares": 0,
-      "reach": 132,
-      "totalTimeWatched": 74.4,
-      "averageTimeWatched": 31.66
+      "reach": 135,
+      "totalTimeWatched": 74.82,
+      "averageTimeWatched": 30.54
     }
   },
   {
@@ -499,12 +499,12 @@
     "buffer_post": "6af37d737c81278dfdb744d0",
     "buffer_status": "sent",
     "sent_at": "2026-11-11T00:02:17.588Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 2.78,
-      "views": 144,
+      "engagementRate": 2.76,
+      "views": 145,
       "shares": 0,
       "reach": 137,
       "totalTimeWatched": 110.67,
@@ -519,16 +519,16 @@
     "buffer_post": "6af4f605bc9f3773a1a7addd",
     "buffer_status": "sent",
     "sent_at": "2026-11-12T00:05:06.252Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 3.33,
-      "views": 120,
+      "engagementRate": 3.28,
+      "views": 122,
       "shares": 0,
-      "reach": 113,
+      "reach": 115,
       "totalTimeWatched": 33.42,
-      "averageTimeWatched": 16.43
+      "averageTimeWatched": 16.17
     }
   },
   {
@@ -539,7 +539,7 @@
     "buffer_post": "6af67ddfda25c4db3e8faca1",
     "buffer_status": "sent",
     "sent_at": "2026-11-13T03:04:37.179Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 0,
       "comments": 0,
@@ -559,7 +559,7 @@
     "buffer_post": "6af7af169257ce33981f6566",
     "buffer_status": "sent",
     "sent_at": "2026-11-14T01:01:25.717Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 5,
       "comments": 0,
@@ -579,16 +579,16 @@
     "buffer_post": "6af90aa3b9a106584c7e31b3",
     "buffer_status": "sent",
     "sent_at": "2026-11-16T00:02:29.767Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.54,
-      "views": 186,
+      "engagementRate": 0.49,
+      "views": 206,
       "shares": 0,
       "reach": 165,
-      "totalTimeWatched": 30.05,
-      "averageTimeWatched": 10.02
+      "totalTimeWatched": 31.42,
+      "averageTimeWatched": 9.11
     }
   },
   {
@@ -599,12 +599,12 @@
     "buffer_post": "6afa5dad06e1675856bb95f0",
     "buffer_status": "sent",
     "sent_at": "2026-11-16T02:01:53.762Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 2,
       "comments": 0,
-      "engagementRate": 1.61,
-      "views": 124,
+      "engagementRate": 1.6,
+      "views": 125,
       "shares": 0,
       "reach": 120,
       "totalTimeWatched": 51.98,
@@ -619,16 +619,16 @@
     "buffer_post": "6afbc1a23e42cd001e48c82c",
     "buffer_status": "sent",
     "sent_at": "2026-11-18T00:05:15.718Z",
-    "metrics_updated": "2026-12-03T10:50:24.332Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 0,
       "comments": 0,
       "engagementRate": 0,
-      "views": 130,
+      "views": 131,
       "shares": 0,
-      "reach": 126,
+      "reach": 127,
       "totalTimeWatched": 51.1,
-      "averageTimeWatched": 22.54
+      "averageTimeWatched": 22.38
     }
   },
   {
@@ -699,16 +699,16 @@
     "buffer_post": "6b00ec3320a2d09a0ac233c3",
     "buffer_status": "sent",
     "sent_at": "2026-11-21T01:02:17.384Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.150Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.67,
-      "views": 150,
+      "engagementRate": 0.6,
+      "views": 166,
       "shares": 0,
-      "reach": 137,
-      "totalTimeWatched": 77.4,
-      "averageTimeWatched": 30.16
+      "reach": 150,
+      "totalTimeWatched": 77.75,
+      "averageTimeWatched": 27.44
     }
   },
   {
@@ -719,7 +719,7 @@
     "buffer_post": "6b0248c5d5eabfb8cc74f375",
     "buffer_status": "sent",
     "sent_at": "2026-11-23T00:02:33.266Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 0,
       "comments": 0,
@@ -739,7 +739,7 @@
     "buffer_post": "6b038b2ad864a011050a0ba6",
     "buffer_status": "sent",
     "sent_at": "2026-11-23T01:02:28.297Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 0,
       "comments": 0,
@@ -799,16 +799,16 @@
     "buffer_post": "6b07995bd4eda4b659cde6d4",
     "buffer_status": "sent",
     "sent_at": "2026-11-27T00:02:51.429Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.96,
-      "views": 104,
+      "engagementRate": 0.95,
+      "views": 105,
       "shares": 0,
-      "reach": 103,
-      "totalTimeWatched": 26.63,
-      "averageTimeWatched": 14.53
+      "reach": 105,
+      "totalTimeWatched": 25.17,
+      "averageTimeWatched": 13.6
     }
   },
   {
@@ -819,16 +819,16 @@
     "buffer_post": "6b08eb3e70e2a88e2cede5b6",
     "buffer_status": "sent",
     "sent_at": "2026-11-28T00:02:45.185Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 1,
       "comments": 0,
-      "engagementRate": 0.81,
-      "views": 123,
+      "engagementRate": 0.8,
+      "views": 125,
       "shares": 0,
       "reach": 122,
-      "totalTimeWatched": 29.48,
-      "averageTimeWatched": 13.82
+      "totalTimeWatched": 28.27,
+      "averageTimeWatched": 12.95
     }
   },
   {
@@ -839,16 +839,16 @@
     "buffer_post": "6b0a395deab081a3f516dd46",
     "buffer_status": "sent",
     "sent_at": "2026-11-28T12:13:10.627Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 2.78,
-      "views": 144,
+      "engagementRate": 2.76,
+      "views": 145,
       "shares": 0,
-      "reach": 144,
-      "totalTimeWatched": 62.53,
-      "averageTimeWatched": 24.69
+      "reach": 145,
+      "totalTimeWatched": 59.5,
+      "averageTimeWatched": 23.33
     }
   },
   {
@@ -859,16 +859,16 @@
     "buffer_post": "6b0b76945e276ead9fe8f2eb",
     "buffer_status": "sent",
     "sent_at": "2026-11-30T00:01:44.432Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 2,
       "comments": 0,
       "engagementRate": 1.55,
       "views": 129,
       "shares": 0,
-      "reach": 125,
-      "totalTimeWatched": 58.95,
-      "averageTimeWatched": 26.8
+      "reach": 126,
+      "totalTimeWatched": 58.02,
+      "averageTimeWatched": 26.37
     }
   },
   {
@@ -879,16 +879,16 @@
     "buffer_post": "6b0cd379fdca5b4894212b56",
     "buffer_status": "sent",
     "sent_at": "2026-11-30T02:20:14.232Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 4,
       "comments": 0,
-      "engagementRate": 3.1,
-      "views": 129,
+      "engagementRate": 3.05,
+      "views": 131,
       "shares": 0,
-      "reach": 124,
-      "totalTimeWatched": 25.17,
-      "averageTimeWatched": 11.1
+      "reach": 125,
+      "totalTimeWatched": 23.85,
+      "averageTimeWatched": 10.45
     }
   },
   {
@@ -899,16 +899,16 @@
     "buffer_post": "6b0e9189997512c96a39529d",
     "buffer_status": "sent",
     "sent_at": "2026-12-02T00:02:44.101Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
       "reactions": 3,
       "comments": 0,
-      "engagementRate": 2.61,
-      "views": 115,
+      "engagementRate": 2.56,
+      "views": 117,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 20.05,
-      "averageTimeWatched": 10.29
+      "reach": 117,
+      "totalTimeWatched": 20.08,
+      "averageTimeWatched": 10.13
     }
   },
   {
@@ -919,16 +919,16 @@
     "buffer_post": "6b1043c76b6400d5f7e04f03",
     "buffer_status": "sent",
     "sent_at": "2026-12-03T00:02:59.413Z",
-    "metrics_updated": "2026-12-03T10:50:24.331Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
     "metrics": {
-      "reactions": 11,
+      "reactions": 73,
       "comments": 0,
-      "engagementRate": 5.26,
-      "views": 209,
+      "engagementRate": 10.86,
+      "views": 672,
       "shares": 0,
-      "reach": 0,
-      "totalTimeWatched": 36.03,
-      "averageTimeWatched": 10.2
+      "reach": 521,
+      "totalTimeWatched": 202.13,
+      "averageTimeWatched": 17.6
     }
   },
   {
@@ -940,6 +940,326 @@
     "buffer_status": "error",
     "sent_at": null,
     "metrics_updated": "2026-12-03T20:33:24.290Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "title": "A Multi State Investigation in 1984",
+    "seconds": 70.8,
+    "wikipedia": "https://en.wikipedia.org/wiki/Norman_Newsted",
+    "buffer_post": "6b12484bf33bf60cfdace996",
+    "buffer_status": "sent",
+    "sent_at": "2026-12-05T00:03:54.232Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
+    "metrics": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.32,
+      "views": 76,
+      "shares": 0,
+      "reach": 76,
+      "totalTimeWatched": 28.77,
+      "averageTimeWatched": 19.62
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "title": "The False Name Before the Dark (Part 1)",
+    "seconds": 73.9,
+    "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Eddowes",
+    "buffer_post": "6b130800e6d8f4e4b99a4ea5",
+    "buffer_status": "error",
+    "sent_at": null,
+    "metrics_updated": "2026-12-04T18:35:44.507Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Who was her perpetrator? (Part 2)",
+    "seconds": 64.4,
+    "wikipedia": "https://en.wikipedia.org/wiki/Catherine_Eddowes",
+    "buffer_post": "6b133ed7eaa13026b61697ac",
+    "buffer_status": "error",
+    "sent_at": null,
+    "metrics_updated": "2026-12-04T22:29:43.807Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Mystery Along Merritt Parkway",
+    "seconds": 75.3,
+    "wikipedia": "https://en.wikipedia.org/wiki/Bra_murders",
+    "buffer_post": "6b136a96a9e9f3efc0eed701",
+    "buffer_status": "sent",
+    "sent_at": "2026-12-08T00:04:27.510Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
+    "metrics": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.49,
+      "views": 67,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 19.32,
+      "averageTimeWatched": 16.1
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Peach Orchard Evidence (Part 1)",
+    "seconds": 68.9,
+    "wikipedia": "https://en.wikipedia.org/wiki/Juan_Corona",
+    "buffer_post": "6b141819d6128a66acac28f4",
+    "buffer_status": "sent",
+    "sent_at": "2026-12-09T00:04:43.161Z",
+    "metrics_updated": "2026-12-09T04:56:20.149Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 61,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 13.28,
+      "averageTimeWatched": 12.86
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Ledger Evidence in Sutter County (Part 2)",
+    "seconds": 76.8,
+    "wikipedia": "https://en.wikipedia.org/wiki/Juan_Corona",
+    "buffer_post": "6b145ab0917a597feb491ebf",
+    "buffer_status": "error",
+    "sent_at": null,
+    "metrics_updated": "2026-12-05T18:40:48.215Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "title": "The Oregon Prison Director Mystery",
+    "seconds": 70.5,
+    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Francke",
+    "buffer_post": "6b148cbf8f3fff7d7293ed6e",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-05T22:14:23.041Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The Green Bicycle Mystery (Part 1)",
+    "seconds": 74.4,
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Bicycle_Case",
+    "buffer_post": "6b14b2e26f7991d6c5fb3fcb",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-06T00:57:06.359Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The Mystery of the Green Bicycle (Part 2)",
+    "seconds": 67.4,
+    "wikipedia": "https://en.wikipedia.org/wiki/Green_Bicycle_Case",
+    "buffer_post": "6b1569f51835e1e9e955ebcf",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-06T13:58:13.990Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Iceman's Hidden Life",
+    "seconds": 69.5,
+    "wikipedia": "https://en.wikipedia.org/wiki/Richard_Kuklinski",
+    "buffer_post": "6b15a85ed2f760b73392f4be",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-06T18:24:30.146Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The Secret Circle of Sala Sweden (Part 1)",
+    "seconds": 69.7,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sala_gang",
+    "buffer_post": "6b15e67ce154bdb5d428181e",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-06T22:49:32.582Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "title": "How a mystic cult terrorized 1930s Sweden (Part 2)",
+    "seconds": 70.0,
+    "wikipedia": "https://en.wikipedia.org/wiki/Sala_gang",
+    "buffer_post": "6b16033668318216fac103c3",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-07T00:52:06.642Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "title": "The weapon that linked five homicides",
+    "seconds": 76.2,
+    "wikipedia": "https://en.wikipedia.org/wiki/James_Dale_Ritchie",
+    "buffer_post": "6b16dc68b0836c702c0109ae",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-07T16:18:48.966Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Why were medical careers ending in tragedy? (Part 1)",
+    "seconds": 82.9,
+    "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Garcia_%28serial_killer%29",
+    "buffer_post": "6b1785d58f7a00e624f2cd6f",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-08T04:21:41.904Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Standstill at King Soopers (Part 1)",
+    "seconds": 72.0,
+    "wikipedia": "https://en.wikipedia.org/wiki/2021_Boulder_shooting",
+    "buffer_post": "6b18ab55ee4647a4ea4296f1",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-09T01:13:57.452Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "The Law That Saved Irmgard Swinka",
+    "seconds": 80.7,
+    "wikipedia": "https://en.wikipedia.org/wiki/Irmgard_Swinka",
+    "buffer_post": "6b19f364e63d8e6a1bcf688e",
+    "buffer_status": "scheduled",
+    "sent_at": null,
+    "metrics_updated": "2026-12-10T00:33:40.174Z",
     "metrics": {
       "reactions": 0,
       "comments": 0,
