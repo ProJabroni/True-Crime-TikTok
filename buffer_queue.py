@@ -69,7 +69,7 @@ def _when(text):
 
 
 def next_slot(key=None, now=None):
-    """The next 7pm (New York) that has no TikTok post yet and is at least 20 hours after the last one."""
+    """The next 7pm (New York) with no TikTok post that day and none within 20 hours of it."""
     now = now or datetime.now(timezone.utc)
     hour = int(CFG.get("post_hour_new_york", 19))
     taken = []  # times of posts already out or booked
@@ -87,12 +87,11 @@ def next_slot(key=None, now=None):
         except Exception as e:  # noqa: BLE001
             print(f"could not read Buffer's posts: {e}", file=sys.stderr)
     taken_days = {t.astimezone(NY).date() for t in taken}
-    latest = max(taken, default=None)
     day = now.astimezone(NY).date()
     while True:
         slot = datetime(day.year, day.month, day.day, hour, 0, tzinfo=NY)
         ok = (slot - now >= timedelta(minutes=45) and day not in taken_days
-              and (latest is None or slot - latest >= timedelta(hours=20)))
+              and all(abs(slot - t) >= timedelta(hours=20) for t in taken))
         if ok:
             return slot.astimezone(timezone.utc)
         day += timedelta(days=1)

@@ -44,6 +44,17 @@ times a day; a try makes a video only when none is booked yet, and books it in B
 exact time: the next free 7pm New York (`post_hour_new_york`), one a day, never within 20 hours
 of the last post (TikTok blocks posts that go out close together as spam).
 
+**Who the stories are about** (`female_lead_share`): about 70% of cases are picked so a woman is at the
+centre of the story (victim, suspect or investigator), judged from the article; the writer is told to
+tell it through her. Mass shootings and attacks are skipped. Every single video has a clear beginning,
+middle and end, and the opening question is about what the video answers, without giving it away.
+
+**Pictures** stay in the simple comic style: the style leads the picture prompt, and Gemini's look at
+each picture also checks it isn't photo-like; if it is, it's remade.
+
+**Remove booked posts**: list their Buffer post ids in `remove-posts.txt` and commit; their 7pm slots
+are filled again by the next runs.
+
 **Two-part cases** (`two_part_cases`): a long case (`two_part_min_chars`) is told as Part 1 and
 Part 2 on two nights. Part 1 stops at the turning point and ends "Part two is tomorrow night.
 Follow so you don't miss it."; the next run makes Part 2 from the saved script

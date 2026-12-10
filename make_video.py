@@ -91,7 +91,8 @@ FICTION_CATS = re.compile(
 # Wars, military operations, terrorism and political conflicts: not the channel's kind of story.
 SENSITIVE_CATS = re.compile(
     r"military operations|\bwars?\b|battles|world war|prisoners of war|conflict|terroris|militant|insurgen|"
-    r"guerrilla|genocide|holocaust|coups|intifada|occupation",
+    r"guerrilla|genocide|holocaust|coups|intifada|occupation|mass shootings|spree shootings|school shootings|"
+    r"shootings in|attacks in",
     re.I)
 
 
@@ -259,8 +260,8 @@ Otherwise return JSON exactly like:
   "hashtags": ["..."]
 }
 - {scenes_min} to {scenes_max} scenes.
-- Scene 1 is the HOOK, and it decides whether people keep watching. It is ONE short, intriguing line (under 15 words), usually a question, and it is also shown in big letters on screen, so it must read well on its own. It is built on the strangest or most surprising TRUE detail in the article, that makes the viewer need the answer. Tease the mystery; do not give away the ending, and never exaggerate or mislead. Good hooks for the style (do not copy them): "How was this man able to hitch a ride out of prison?", "Why did a quiet bank clerk walk out with a million dollars and never come back?", "What were police looking for under a suburban kitchen floor for forty years?". Avoid weak openers such as "This is the story of", "Meet", "Have you ever heard of", "You won't believe".
-- Scene 2 starts the story properly with who, where and when: it MUST say out loud the date (always the year, plus the month and day when the article gives them) and the place (the town or city and the state or country). The viewer must know when and where this happened within the first half of the video, so never save the date or place for later. Then tell the story in order: background, what happened, the investigation and evidence, key turning points, suspects or trial. The last scene says how the case ended or where it stands today. Do not add any "like", "follow" or "subscribe" line yourself; the closing call to action is added automatically.
+- Scene 1 is the HOOK, and it decides whether people keep watching. It is ONE short, intriguing line (under 15 words), usually a question, and it is also shown in big letters on screen, so it must read well on its own. It is built on the strangest or most surprising TRUE detail in the article, that makes the viewer need the answer. It must be RELEVANT: it asks the central question that this video's story answers by its end (for a part one, the question part two answers), and it names something concrete from the case (a person, an object, a place or an act), never a vague or generic line like "Why were medical careers ending in tragedy?". It must stay MYSTERIOUS: tease the question, never give away the answer, and never exaggerate or mislead. Good hooks for the style (do not copy them): "How was this man able to hitch a ride out of prison?", "Why did a quiet bank clerk walk out with a million dollars and never come back?", "What were police looking for under a suburban kitchen floor for forty years?". Avoid weak openers such as "This is the story of", "Meet", "Have you ever heard of", "You won't believe".
+- Scene 2 starts the story properly with who, where and when: it MUST say out loud the date (always the year, plus the month and day when the article gives them) and the place (the town or city and the state or country). The viewer must know when and where this happened within the first half of the video, so never save the date or place for later. Then tell the story in order, with a clear BEGINNING, MIDDLE and END: the beginning (scenes 2 and 3) sets up who, where, when and what happened; the middle follows the investigation, the evidence, the suspects and the turning point; the end (the last one or two scenes) resolves it: how the case was solved or ended, the verdict or punishment, or where it stands today if unsolved, and it answers the hook's question. Never stop mid-story or leave the viewer unsure how it ended. Do not add any "like", "follow" or "subscribe" line yourself; the closing call to action is added automatically.
 - Total narration {words_min} to {words_max} words. Short spoken sentences. No emojis, no stage directions.
 - NEVER use digits in narration. Spell out every number, date, year, time and amount exactly as a narrator says it: "August thirty-first, nineteen eighty-five", "the third of March", "seven thirty in the evening", "twenty-three years old", "one point five million dollars".
 - setting: where and when the case happened, from the article: country (e.g. "Germany"), place (city or region, e.g. "a village near Munich, Bavaria") and era (e.g. "1940s"). Every picture is drawn in this setting.
@@ -523,6 +524,19 @@ def part2_brief(part1):
             "tags and looks: " + chars)
 
 
+FEMALE_FOCUS = ("The woman at the centre of this case (the victim, the suspect or the investigator) is the main "
+                "character: tell the story through her, and show her in the pictures.")
+PRONOUNS_F = re.compile(r"\b(she|her|hers|herself)\b", re.I)
+PRONOUNS_M = re.compile(r"\b(he|him|his|himself)\b", re.I)
+
+
+def female_led(text):
+    """A woman is at the centre of the article: plenty of she/her, and not drowned out by he/him."""
+    part = text[:15000]
+    f, m = len(PRONOUNS_F.findall(part)), len(PRONOUNS_M.findall(part))
+    return f >= 12 and f >= CFG.get("female_pronoun_share", 0.4) * (f + m)
+
+
 def last_posted_part():
     for h in reversed(load_json(HISTORY_FILE, [])):
         if "queued" in h.get("status", ""):
@@ -742,19 +756,25 @@ def _parse_boxes(text, w, h):
     return boxes
 
 
+LOOKS_LIKE_PHOTO = None  # set by each vision look: did the picture come out photo-realistic?
+
+
 def vision_text_boxes(path):
     """Ask Gemini (vision) where any lettering is, including garbled or partial letters that OCR can't read.
     Returns a list of (left, top, width, height) pixel boxes, [] if clean, or None if it couldn't tell
     (then OCR alone decides for this picture). Gives up for the run only after several failures in a row."""
-    global _VISION_FAILS
+    global _VISION_FAILS, LOOKS_LIKE_PHOTO
+    LOOKS_LIKE_PHOTO = None
     if not (GEMINI_KEY and CFG.get("vision_text_check", True)) or _VISION_FAILS >= 2:
         return None
     from PIL import Image
     w, h = Image.open(path).size
-    prompt = ("This is an illustration. Find ANY text in it: letters, words, numbers, signs, labels, logos, "
-              "license plates, writing on paper or screens, even if garbled, partial, tiny or fake. "
-              'Reply with JSON only, exactly like {"boxes": [[ymin, xmin, ymax, xmax]]}, coordinates '
-              'normalized 0-1000, one box per text area. If there is no text at all, reply {"boxes": []}.')
+    prompt = ("This should be a flat comic-book drawing. 1) Find ANY text in it: letters, words, numbers, signs, "
+              "labels, logos, license plates, writing on paper or screens, even if garbled, partial, tiny or fake. "
+              "2) Say whether it looks like a photograph or a photo-realistic 3D render instead of a drawing with "
+              'ink outlines and flat colors. Reply with JSON only, exactly like '
+              '{"boxes": [[ymin, xmin, ymax, xmax]], "photo": false}, coordinates normalized 0-1000, one box per '
+              'text area; "boxes": [] if there is no text at all.')
     body = {"contents": [{"role": "user", "parts": [
                 {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(path.read_bytes()).decode()}},
                 {"text": prompt}]}],
@@ -787,6 +807,7 @@ def vision_text_boxes(path):
                 problem = f"{model}: unreadable reply ({e}): {str(data)[:200]}"
                 break
             _VISION_FAILS = 0
+            LOOKS_LIKE_PHOTO = bool(re.search(r'"photo"\s*:\s*true', text, re.I))
             time.sleep(CFG.get("vision_pause", 2))
             return boxes
     _VISION_FAILS += 1
@@ -842,17 +863,19 @@ def make_image(prompt, path, seed):
         tmp = path.with_name(f"{path.stem}_try{attempt}{path.suffix}")
         make_image_once(prompt, tmp, seed + attempt * 101)
         boxes = lettering_boxes(tmp)
+        photo = LOOKS_LIKE_PHOTO is True  # must stay the comic style, never a photo look
         area = sum(bw * bh for _, _, bw, bh in boxes)
-        if best is None or area < best[0]:
-            best = (area, tmp, boxes)
+        if best is None or (photo, area) < best[0]:
+            best = ((photo, area), tmp, boxes)
         # The slow on-GitHub generator gets one retry at most.
         retries = CFG.get("text_retries", 3) if CF_AVAILABLE else min(1, CFG.get("text_retries", 3))
-        if not boxes or attempt >= retries:
+        if (not boxes and not photo) or attempt >= retries:
             if boxes:
                 log("  every try had some lettering; keeping the cleanest and painting it out")
             break
         attempt += 1
-        log(f"  picture has lettering on it ({len(boxes)} spots), making another")
+        log("  picture looks like a photo, not a comic drawing; making another" if photo else
+            f"  picture has lettering on it ({len(boxes)} spots), making another")
     best[1].replace(path)
     if best[2]:
         remove_lettering(path, best[2])
@@ -880,7 +903,7 @@ def cloudflare_image(prompt, path, seed):
     url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}/ai/run/{CFG['cloudflare_image_model']}"
     for attempt in range(5):
         base = prompt if attempt < 3 else SAFE_PROMPT  # last tries: something that can't be refused
-        full = f"{base}, {CFG['image_style']}"[:2000]
+        full = f"{CFG.get('image_style_lead', 'Flat 2D comic book drawing, not a photo')}: {base}. {CFG['image_style']}"[:2000]
         try:
             r = requests.post(url, headers={"Authorization": f"Bearer {CF_TOKEN}"},
                               json={"prompt": full, "steps": CFG["image_steps"]},
@@ -1264,6 +1287,10 @@ def main():
         title = real_title = pending["wikipedia_title"]
         url = pending["wikipedia_url"]
         log(f"Making Part 2 of {real_title}")
+    want_female = not pending and random.random() < CFG.get("female_lead_share", 0.7)
+    if want_female:
+        log("Looking for a case with a woman at the centre of it")
+    not_female = 0
     for n, title in enumerate([] if pending else candidates(set(used))):
         if n >= CFG.get("max_candidates", 24):
             break
@@ -1283,9 +1310,18 @@ def main():
             if dark:
                 log(f"  case involves sexual violence or child victims ({dark}), skipping")
                 continue
+            if want_female and not female_led(text):
+                log("  not centred on a woman; saving it for another day")
+                used[:] = [t for t in used if t not in (title, real_title)]  # still available later
+                not_female += 1
+                if not_female >= CFG.get("female_search_limit", 15):
+                    log("  no woman-led case found in this batch; taking the next good case")
+                    want_female = False
+                continue
+            focus = FEMALE_FOCUS if want_female else ""
             two = (CFG.get("two_part_cases") and len(text) >= CFG.get("two_part_min_chars", 15000)
                    and last_posted_part() != 2)  # a single case after each two-parter, for variety
-            script = write_script(real_title, text, PART1_BRIEF if two else "")
+            script = write_script(real_title, text, "\n".join(x for x in (PART1_BRIEF if two else "", focus) if x))
             if script.get("skip"):
                 log(f"  skipped by writer: {script.get('reason', '')}")
                 script = None
@@ -1293,7 +1329,7 @@ def main():
             if two:
                 log("  long case: telling it in two parts")
                 try:
-                    part2 = write_script(real_title, text, part2_brief(script))
+                    part2 = write_script(real_title, text, "\n".join(x for x in (part2_brief(script), focus) if x))
                 except ValueError as e:
                     log(f"  part two failed: {e}")
                     part2 = None
@@ -1302,7 +1338,7 @@ def main():
                 else:
                     log("  no good part two; telling it in one video instead")
                     part2 = None
-                    script = write_script(real_title, text)
+                    script = write_script(real_title, text, focus)
             break
         except (ValueError, json.JSONDecodeError, requests.RequestException) as e:
             log(f"  failed: {e}")

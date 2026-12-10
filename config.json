@@ -76,6 +76,12 @@
   "closing_line": "Follow for a new case every night.",
   "end_card": "FOLLOW FOR A NEW\\NCASE EVERY NIGHT",
 
+  "female_lead_share": 0.7,
+  "female_pronoun_share": 0.4,
+  "female_search_limit": 15,
+  "max_candidates": 40,
+  "image_style_lead": "Flat 2D comic book drawing, not a photo",
+
   "two_part_cases": true,
   "two_part_min_chars": 9000,
   "part1_closing_line": "Part two is tomorrow night. Follow so you don't miss it.",
@@ -87,5 +93,5 @@
   "extra_hashtags": ["truecrime", "truecrimetok", "coldcase"],
   "max_hashtags": 6,
   "caption_questions": ["Who do you think did it?", "What do you think really happened?", "Should this case be reopened?", "Would you have noticed the signs?"],
-  "keep_videos_online": 10
+  "keep_videos_online": 20
 }
