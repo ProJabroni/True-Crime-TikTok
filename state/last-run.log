@@ -19,6 +19,9 @@ No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+
 Running kernel seems to be up-to-date.
 
 No services need to be restarted.
@@ -28,143 +31,35 @@ No containers need to be restarted.
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Looking for a case with a woman at the centre of it
-Looking in Category:American murderers
-  3543 unused articles
-Trying: David Neal Cox
-  case involves sexual violence or child victims (Category:American people convicted of child sexual abuse), skipping
-Trying: Jared Lee Loughner
-  not centred on a woman; saving it for another day
-Trying: Mad Dog Coll
-  not centred on a woman; saving it for another day
-Trying: Curtis Clinton
-  case involves sexual violence or child victims (sexual violence in the article), skipping
-Trying: Nathaniel Code
-  case involves sexual violence or child victims (Category:American people convicted of attempted rape), skipping
-Trying: Shields Green
-  not centred on a woman; saving it for another day
-Trying: Terry Nichols
-  not the right kind of case (Category:American people imprisoned on terrorism charges), skipping
-Trying: Carolyn Warmus
-  case involves sexual violence or child victims (sexual violence in the article), skipping
-Looking in Category:Murder in the United States
-  1092 unused articles
-Trying: Phillip Coleman (spree killer)
-  not centred on a woman; saving it for another day
-Trying: 2007 Trolley Square shooting
-  not the right kind of case (Category:2007 mass shootings in the United States), skipping
-Trying: Hamdania incident
-  not the right kind of case (Category:Baghdad Governorate in the Iraq War), skipping
-Trying: 2017 Las Vegas shooting
-  not the right kind of case (Category:2017 mass shootings in the United States), skipping
-Trying: Villisca axe murders
-  case involves sexual violence or child victims (Category:Child murder in Iowa), skipping
-Trying: Fred A. Leuchter
-  not the right kind of case (Category:American Holocaust deniers), skipping
-Trying: Attica Prison riot
-  case involves sexual violence or child victims (Category:Prison rape in the United States), skipping
-Trying: Dean Smith
-  not the right kind of case (Category:American anti–Iraq War activists), skipping
-Looking in Category:Unsolved murders in the United States
-  571 unused articles
-Trying: All Eyez on Me (film)
-  not the right kind of case (Category:2010s hip-hop films), skipping
-Trying: West Fertilizer Company explosion
-  not centred on a woman; saving it for another day
-Trying: Murder of Tammy Terrell
-  case involves sexual violence or child victims (Category:Child murder in Nevada), skipping
-Trying: Bobby Donati
-  not centred on a woman; saving it for another day
-Trying: Murder of Joyce Malecki
-  case involves sexual violence or child victims (sexual violence in the article), skipping
-Trying: Murder of Seth Rich
-  not centred on a woman; saving it for another day
-Trying: L.A. Noire
-  not the right kind of case (Category:2011 video games), skipping
-Trying: Preparedness Day bombing
-  not the right kind of case (Category:20th-century anarchist terrorist incidents), skipping
-Looking in Category:American serial killers
-  788 unused articles
-Trying: Alton Coleman
-  case involves sexual violence or child victims (Category:American people convicted of child sexual abuse), skipping
-Trying: Edward Edwards (serial killer)
-  not centred on a woman; saving it for another day
-Trying: Gerald Pizzuto
-  case involves sexual violence or child victims (Category:American people convicted of rape), skipping
-Trying: Rodney Alcala
-  case involves sexual violence or child victims (Category:American people convicted of child sexual abuse), skipping
-Trying: Michael Swango
-  not centred on a woman; saving it for another day
-Trying: Christopher Wilder
-  case involves sexual violence or child victims (Category:American rapists), skipping
-Trying: Dean Corll
-  case involves sexual violence or child victims (Category:American rapists), skipping
-Trying: Ted Kaczynski
-  not the right kind of case (Category:American people imprisoned on terrorism charges), skipping
-Looking in Category:English serial killers
-  198 unused articles
-Trying: Frederick Bailey Deeming
-  not centred on a woman; saving it for another day
-Trying: Lulu (opera)
-  not the right kind of case (Category:1937 operas), skipping
-Trying: Mary Jane Kelly
-  script written by gemini-3.8-flash
-  7 scenes, 121 words, first half is missing the place
-  asking for a rewrite
-  script written by gemini-3.8-flash
-  7 scenes, 119 words
-  long case: telling it in two parts
-  script written by gemini-3.8-flash
-  7 scenes, 125 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (429), retrying
-  Gemini gemini-3.8-flash busy (503), retrying
-  Gemini gemini-3.8-flash failed: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  script written by gemini-3.6-flash
-  7 scenes, 115 words, first half is missing the place
-  asking for a rewrite
-  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
-  Gemini gemini-3.6-flash busy (503), retrying
-  script written by gemini-3.6-flash
-  7 scenes, 127 words, first half is missing the place
-  asking for a rewrite
-Making video: The Mystery of Number Thirteen Miller's Court (Mary Jane Kelly)
-  pictures: place, subject, place, place, place, place, police
+Making Part 2 of Mary Jane Kelly
+Making video: The Unsolved Mystery of Miller's Court (Mary Jane Kelly)
+  pictures: place, place, subject, police, place, place, place
   picture 1/7 (place)
+  picture has lettering on it (2 spots), making another
   picture has lettering on it (1 spots), making another
-  picture should have no people but shows 1; making another
-  picture 2/7 (subject)
-  picture has lettering on it (1 spots), making another
-  picture 3/7 (place)
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
-  picture 4/7 (place)
+  picture 2/7 (place)
+  picture 3/7 (subject)
+  painted over 1 bits of lettering
+  picture 4/7 (police)
+  painted over 1 bits of lettering
   picture 5/7 (place)
-  picture should have no people but shows 5; making another
-  picture should have no people but shows 8; making another
-  picture has lettering on it (1 spots), making another
+  picture 6/7 (place)
+  picture 7/7 (place)
+  picture should have no people but shows 1; making another
+  picture has lettering on it (3 spots), making another
+  picture should have no people but shows 1; making another
   every try had some lettering; keeping the cleanest and painting it out
   painted over 1 bits of lettering
-  painted over 3 bits of lettering
-  picture 6/7 (place)
-  picture has lettering on it (1 spots), making another
-  picture 7/7 (police)
   narrating
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
   rendering scene 1/7
@@ -175,11 +70,10 @@ Making video: The Mystery of Number Thirteen Miller's Court (Mary Jane Kelly)
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 66.0 seconds, 12.4 MB
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
+Video ready: 70.4 seconds, 14.0 MB
+  waiting for GitHub Pages (200)
+  waiting for GitHub Pages (200)
 Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-10-mary-jane-kelly.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Thu Dec 10, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b1a39d7ea9a707d3946955f).
+Booking it for Fri Dec 11, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b1b07ce699ba6992478cd4a).
