@@ -3,6 +3,7 @@
 
     python buffer_queue.py          prints how many TikTok posts are waiting (scheduled) in Buffer
     python buffer_queue.py slot     prints the next free 7pm (New York) slot, in UTC
+    python buffer_queue.py hours    prints how many hours until that slot (the daily run's check)
 
 Every video is booked for an exact time (7pm New York), at most one a day and never within
 20 hours of the last one: posts that went out close together were blocked by TikTok as spam.
@@ -99,6 +100,9 @@ def next_slot(key=None, now=None):
 
 if __name__ == "__main__":
     key = os.environ.get("BUFFER_API_KEY", "").strip()
+    if sys.argv[1:] == ["hours"]:  # whole hours until the next open 7pm slot
+        print(int((next_slot(key) - datetime.now(timezone.utc)).total_seconds() // 3600))
+        sys.exit(0)
     if sys.argv[1:] == ["slot"]:
         print(next_slot(key).strftime("%Y-%m-%dT%H:%M:%S.000Z"))
         sys.exit(0)

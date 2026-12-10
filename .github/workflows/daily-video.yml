@@ -49,11 +49,12 @@ jobs:
               SKIP=true
             else
               pip install -q requests
-              WAITING=$(python buffer_queue.py | tail -1)
-              MAX=$(jq -r '.max_waiting_in_buffer // 1' config.json)
-              echo "TikTok posts already waiting in Buffer: $WAITING (limit $MAX)"
-              if [ "${WAITING:-0}" -ge "$MAX" ] 2>/dev/null; then
-                echo "The next video is already booked in Buffer; nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
+              # Make a video only when the next open 7pm is coming up (within about a day);
+              # later open slots are filled by later runs, so videos never pile up.
+              HOURS=$(python buffer_queue.py hours | tail -1)
+              echo "Next open 7pm slot is in $HOURS hours."
+              if [ "${HOURS:-0}" -gt 30 ] 2>/dev/null; then
+                echo "The next 7pm is already booked; nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
                 SKIP=true
               fi
             fi
@@ -139,7 +140,10 @@ jobs:
           cd site
           mkdir -p videos
           cp ../out/video.mp4 "videos/$SLUG.mp4"
-          ls videos/*.mp4 | sort -r | tail -n +$((KEEP + 1)) | xargs -r rm -f
+          # Remove old videos, but never one that is still booked in Buffer (it would fail to post).
+          jq -r --arg now "$(date -u +%FT%TZ)" '.[] | select((.status | test("queued")) and (.due_at // "") > $now)
+            | .video | split("/") | last' ../state/history.json > /tmp/booked.txt
+          ls videos/*.mp4 | sort -r | tail -n +$((KEEP + 1)) | grep -v -F -f /tmp/booked.txt | xargs -r rm -f
           touch .nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

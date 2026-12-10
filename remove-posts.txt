@@ -1,0 +1,6 @@
+# Buffer post ids to delete (one per line, anything after the id is a note). Edit and commit to run.
+6b148cbf8f3fff7d7293ed6e  Dec 10  Oregon Prison Director (video file expired)
+6b14b2e26f7991d6c5fb3fcb  Dec 11  Green Bicycle Part 1 (video file expired)
+6b1569f51835e1e9e955ebcf  Dec 12  Green Bicycle Part 2 (video file expired)
+6b1785d58f7a00e624f2cd6f  Dec 17  Medical careers Part 1 (its Part 2 was never booked)
+6b18ab55ee4647a4ea4296f1  Dec 18  King Soopers / Boulder shooting
