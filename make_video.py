@@ -687,8 +687,8 @@ def setting_parts(setting):
 SHOT_WORDS = {
     "place": "an empty scene with no people at all, nobody in sight, no figures",
     "subject": "a single figure alone, seen in profile or from behind, looking away from the viewer, not at the camera",
-    "police": "a wide establishing shot from far away, a few tiny distant police officers seen from behind, "
-              "faces not visible, not looking at the camera",
+    "police": "an extreme wide shot of the whole place seen from far away, two or three tiny police officers "
+              "small in the distance, seen from behind, faces not visible, the setting fills most of the picture",
 }
 
 

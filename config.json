@@ -80,7 +80,7 @@
   "female_pronoun_share": 0.4,
   "female_search_limit": 15,
   "max_candidates": 40,
-  "image_style_lead": "Flat 2D comic book drawing, not a photo",
+  "image_style_lead": "One single full-frame flat 2D comic book drawing (no panel borders, not split into panels, not a photo)",
 
   "two_part_cases": true,
   "two_part_min_chars": 9000,
