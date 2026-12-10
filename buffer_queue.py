@@ -33,28 +33,34 @@ def org_ids(key):
     return [o["id"] for o in gql(key, "query { account { organizations { id } } }")["data"]["account"]["organizations"]]
 
 
-def tiktok_posts(key, statuses, days_back=4):
-    """TikTok posts with these statuses created or due in the last few days (or later), newest first."""
+def tiktok_posts(key, statuses):
+    """TikTok posts in Buffer with these statuses (the plain query that is known to work)."""
     query = ("query($input: PostsInput!) { posts(input: $input, first: 50) "
              "{ edges { node { id status dueAt sentAt channelService } } } }")
-    since = (datetime.now(timezone.utc) - timedelta(days=days_back)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     found = []
     for org in org_ids(key):
-        base = {"organizationId": org, "filter": {"status": statuses, "startDate": since}}
-        data = gql(key, query, {"input": {**base, "sort": [{"field": "dueAt", "direction": "desc"}]}})
-        if data.get("errors"):  # older API without sorting/date filter: ask more plainly
-            data = gql(key, query, {"input": {"organizationId": org, "filter": {"status": statuses}}})
+        data = gql(key, query, {"input": {"organizationId": org, "filter": {"status": statuses}}})
         if data.get("errors"):
             raise RuntimeError(str(data["errors"])[:300])
         for edge in data["data"]["posts"]["edges"]:
             node = edge["node"]
-            if str(node.get("channelService", "")).lower() == "tiktok":
+            if str(node.get("channelService", "")).lower() == "tiktok" and node.get("status") in statuses:
                 found.append(node)
     return found
 
 
+def booked_ahead():
+    """Videos this project booked for a time still to come (from state/history.json)."""
+    history = ROOT / "state" / "history.json"
+    if not history.exists():
+        return 0
+    now = datetime.now(timezone.utc)
+    return sum(1 for h in json.loads(history.read_text())
+               if "queued" in h.get("status", "") and h.get("due_at") and _when(h["due_at"]) > now)
+
+
 def waiting_tiktok_posts(key):
-    return sum(1 for p in tiktok_posts(key, ["scheduled"]) if p.get("status") == "scheduled")
+    return len(tiktok_posts(key, ["scheduled"]))
 
 
 def _when(text):
@@ -96,8 +102,10 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["slot"]:
         print(next_slot(key).strftime("%Y-%m-%dT%H:%M:%S.000Z"))
         sys.exit(0)
+    # Our own record of bookings counts too, so a Buffer hiccup can't let videos pile up again.
+    ahead = booked_ahead()
     try:
-        print(waiting_tiktok_posts(key) if key else 0)
+        print(max(waiting_tiktok_posts(key) if key else 0, ahead))
     except Exception as e:  # noqa: BLE001
         print(f"could not read the Buffer queue: {e}", file=sys.stderr)
-        print(0)
+        print(ahead)
