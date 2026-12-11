@@ -774,5 +774,16 @@
     "buffer_post": "6b1b07ce699ba6992478cd4a",
     "ai_label": true,
     "due_at": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "The Informant in the Backseat",
+    "wikipedia": "https://en.wikipedia.org/wiki/Viola_Liuzzo",
+    "seconds": 68.2,
+    "status": "queued in Buffer",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-11-viola-liuzzo.mp4",
+    "buffer_post": "6b1c6ac5a005c256b613d4ae",
+    "ai_label": true,
+    "due_at": "2026-12-13T00:00:00.000Z"
   }
 ]
