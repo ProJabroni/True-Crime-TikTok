@@ -799,5 +799,43 @@
     "status": "queued in Buffer (7pm reminder)",
     "buffer_post": "6b20afaf8f61f5c2da4ba6f1",
     "due_at": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The Secret Circle of Sala Sweden (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sala_gang",
+    "seconds": 69.7,
+    "part": 1,
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-06-sala-gang.mp4",
+    "ai_label": true,
+    "caption": "Part 1 of 2: A secret group operated undetected across Sweden. How did it stay hidden for so long?\n\n#truecrime #truecrimetok #coldcase #sweden #1930s\n\nSource: Wikipedia, \"Sala gang\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "buffer_post": "6b20b01c48a3319c55141922",
+    "due_at": "2026-12-17T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "How a mystic cult terrorized 1930s Sweden (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sala_gang",
+    "seconds": 70.0,
+    "part": 2,
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-sala-gang.mp4",
+    "ai_label": true,
+    "caption": "Part 2 of 2 (Part 1 is on my page): How did a secret mystic group take hold in 1930s Sweden? What do you think really happened?\n\n#truecrime #truecrimetok #coldcase #sweden #1930s\n\nSource: Wikipedia, \"Sala gang\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "buffer_post": "6b20b01df00666398ba32197",
+    "due_at": "2026-12-18T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "The weapon that linked five homicides",
+    "wikipedia": "https://en.wikipedia.org/wiki/James_Dale_Ritchie",
+    "seconds": 76.2,
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-07-james-dale-ritchie.mp4",
+    "ai_label": true,
+    "caption": "A single piece of evidence revealed a hidden history of violence. Would you have noticed the signs?\n\n#truecrime #truecrimetok #coldcase #crimestory\n\nSource: Wikipedia, \"James Dale Ritchie\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "buffer_post": "6b20b01ede170f7913c72d8b",
+    "due_at": "2026-12-19T00:00:00.000Z"
   }
 ]
