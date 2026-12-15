@@ -88,6 +88,7 @@
   "part1_end_card": "PART 2\\NTOMORROW NIGHT",
 
   "buffer_mode": "customScheduled",
+  "buffer_scheduling": "notification",
   "post_hour_new_york": 19,
   "max_waiting_in_buffer": 1,
   "extra_hashtags": ["truecrime", "truecrimetok", "coldcase"],

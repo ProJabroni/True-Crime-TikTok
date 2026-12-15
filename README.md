@@ -57,6 +57,12 @@ look at each picture counts the people and checks where they face, and remakes i
 **Pictures** stay in the simple comic style: the style leads the picture prompt, and Gemini's look at
 each picture also checks it isn't photo-like; if it is, it's remade.
 
+**7pm tap-to-post** (`buffer_scheduling`): TikTok blocks many videos that apps post for you ("spam_risk"),
+so each video is booked in Buffer as a reminder: at 7pm the Buffer app pings your phone; tap it, TikTok opens
+with the video and caption, and you post it. Needs the Buffer app on your phone with notifications on.
+`"automatic"` goes back to posting for you. To move already-booked or blocked posts to reminders, list
+their Buffer post ids, in posting order, in `rebook-posts.txt` and commit.
+
 **Remove booked posts**: list their Buffer post ids in `remove-posts.txt` and commit; their 7pm slots
 are filled again by the next runs.
 

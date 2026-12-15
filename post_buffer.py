@@ -101,7 +101,10 @@ def main():
     }"""
     draft = os.environ.get("BUFFER_DRAFT", "").lower() == "true"
     mode = os.environ.get("BUFFER_MODE", "").strip() or CFG.get("buffer_mode", "customScheduled")
-    post = {"channelId": channel, "text": META["caption"], "schedulingType": "automatic",
+    # "notification": Buffer pings the phone at 7pm and the post is finished in the TikTok app,
+    # because TikTok blocks many app-posted videos as spam ("automatic" posts it for you).
+    scheduling = CFG.get("buffer_scheduling", "notification")
+    post = {"channelId": channel, "text": META["caption"], "schedulingType": scheduling,
             "mode": mode, "assets": [{"video": {"url": url}}]}
     due = None
     if mode == "customScheduled" and not draft:
@@ -130,7 +133,8 @@ def main():
             log(f"{'Saved as a Buffer draft' if draft else 'Queued in Buffer for TikTok'} (post {post_id}).")
             if i == 1:
                 log("Note: turn on the AI-generated label for these posts in TikTok/Buffer.")
-            record("Buffer draft (test)" if draft else "queued in Buffer",
+            record("Buffer draft (test)" if draft else
+                   "queued in Buffer (7pm reminder)" if scheduling == "notification" else "queued in Buffer",
                    video=url, buffer_post=post_id, ai_label=(i == 0),
                    **({"due_at": post["dueAt"]} if due else {}))
             return
