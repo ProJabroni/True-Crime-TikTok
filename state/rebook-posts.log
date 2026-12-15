@@ -1,8 +1,14 @@
-could not read Buffer's posts: 'data'
-could not read Buffer's posts: 'data'
-could not read Buffer's posts: 'data'
-could not read Buffer's posts: 'data'
-could not re-book The Secret Circle of Sala Sweden (Part 1): {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '15m'}}]}
-could not re-book How a mystic cult terrorized 1930s Sweden (Part 2): {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '15m'}}]}
-could not re-book The weapon that linked five homicides: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '15m'}}]}
-could not re-book The Law That Saved Irmgard Swinka: {'errors': [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade', 'extensions': {'code': 'RATE_LIMIT_EXCEEDED', 'window': '15m'}}]}
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+  Buffer says too many requests; waiting a minute
+no caption found for The Secret Circle of Sala Sweden (Part 1); not re-booked
+no caption found for How a mystic cult terrorized 1930s Sweden (Part 2); not re-booked
+no caption found for The weapon that linked five homicides; not re-booked
+booked as a 7pm reminder for Tue Dec 15: The Law That Saved Irmgard Swinka
