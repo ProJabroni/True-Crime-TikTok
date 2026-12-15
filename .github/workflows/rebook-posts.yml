@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: daily-video
@@ -22,6 +23,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
+      - name: Collect full captions from recent runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p metas
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=video&per_page=60" \
+            --jq '.artifacts[] | select(.expired | not) | .id' | while read -r id; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > a.zip 2>/dev/null || continue
+            rm -rf m && unzip -o -q a.zip meta.json -d m 2>/dev/null || continue
+            cp m/meta.json "metas/$(jq -r .slug m/meta.json).json"
+          done
+          ls metas
       - name: Re-book the listed posts
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

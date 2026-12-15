@@ -29,7 +29,7 @@ def record(status, **extra):
     history.append({"date": META["date"], "title": META["title"],
                     "wikipedia": META["wikipedia_url"], "seconds": META["seconds"],
                     **({"part": META["part"]} if META.get("part") else {}),
-                    "status": status, **extra})
+                    "caption": META.get("caption"), "status": status, **extra})
     HISTORY.write_text(json.dumps(history, indent=2, ensure_ascii=False) + "\n")
 
 

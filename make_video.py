@@ -1441,7 +1441,8 @@ def main():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     save_json(OUT / "meta.json", {
         "date": today,
-        "slug": f"{today}-{slugify(real_title)}",
+        # Part 1 and Part 2 are often made the same day: each needs its own file, or Part 2 replaces Part 1.
+        "slug": f"{today}-{slugify(real_title)}" + (f"-part{part}" if part else ""),
         "title": script.get("title", real_title) + (f" (Part {part})" if part else ""),
         "part": part,
         "wikipedia_title": real_title,
