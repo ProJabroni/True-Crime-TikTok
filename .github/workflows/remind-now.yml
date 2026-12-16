@@ -1,0 +1,41 @@
+name: Send a missed video again now
+
+on:
+  push:                     # put the video's Buffer post id in remind-now.txt
+    branches: [main]
+    paths: [remind-now.txt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+jobs:
+  remind:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Buffer reminder and Bark ring
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: |
+          set -o pipefail
+          python remind_now.py 2>&1 | tee state/remind-now.log
+      - name: Save the result
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet && exit 0
+          git commit -qm "Sent a missed video again"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
