@@ -1,0 +1,48 @@
+name: 7pm Bark alert
+
+# Rings your phone (Bark app) at 7pm New York when tonight's TikTok is ready to post, and again at
+# 8pm if Buffer says it still isn't posted. GitHub's timer runs late, so it starts a few times each
+# afternoon and a run waits until 7pm. Edit bark-test.txt to send a test push right away.
+on:
+  schedule:
+    - cron: "17 17 * * *"   # about 12pm New York
+    - cron: "17 19 * * *"   # about 2pm
+    - cron: "17 21 * * *"   # about 4pm
+  push:
+    branches: [main]
+    paths: [bark-test.txt]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bark-alert
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Wait for 7pm and ring
+        env:
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BARK_TEST: ${{ github.event_name == 'push' && '1' || '' }}
+        run: python bark_alert.py
+      - name: Remember what was sent today
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/bark.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -qm "Bark alert sent"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"

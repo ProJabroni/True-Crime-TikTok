@@ -89,6 +89,9 @@
 
   "buffer_mode": "customScheduled",
   "buffer_scheduling": "notification",
+  "bark_level": "timeSensitive",
+  "bark_sound": "alarm",
+  "bark_ring": true,
   "post_hour_new_york": 19,
   "max_waiting_in_buffer": 1,
   "extra_hashtags": ["truecrime", "truecrimetok", "coldcase"],

@@ -63,6 +63,12 @@ with the video and caption, and you post it. Needs the Buffer app on your phone 
 `"automatic"` goes back to posting for you. To move already-booked or blocked posts to reminders, list
 their Buffer post ids, in posting order, in `rebook-posts.txt` and commit.
 
+**7pm Bark alert** (`bark_alert.py`): the free Bark iPhone app rings at 7pm New York (for 30 seconds,
+even in Focus mode) when the night's video is ready; long-press it to copy the caption, tap it to open
+the video. At 8pm it rings again if Buffer says the post still isn't out. Setup: install Bark, copy the
+key from the URL it shows (`https://api.day.app/YOURKEY/...`), save it as the `BARK_KEY` secret, then
+edit `bark-test.txt` for a test push. Settings: `bark_level`, `bark_sound`, `bark_ring`.
+
 **Remove booked posts**: list their Buffer post ids in `remove-posts.txt` and commit; their 7pm slots
 are filled again by the next runs.
 
