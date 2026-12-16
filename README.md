@@ -64,8 +64,8 @@ with the video and caption, and you post it. Needs the Buffer app on your phone 
 their Buffer post ids, in posting order, in `rebook-posts.txt` and commit.
 
 **7pm Bark alert** (`bark_alert.py`): the free Bark iPhone app rings at 7pm New York (for 30 seconds,
-even in Focus mode) when the night's video is ready; long-press it to copy the caption, tap it to open
-the video. At 8pm it rings again if Buffer says the post still isn't out. Setup: install Bark, copy the
+even in Focus mode) when the night's video is ready. It's only the alarm: you post from the Buffer
+notification or the Buffer app. At 8pm it rings again if Buffer says the post still isn't out. Setup: install Bark, copy the
 key from the URL it shows (`https://api.day.app/YOURKEY/...`), save it as the `BARK_KEY` secret, then
 edit `bark-test.txt` for a test push. Settings: `bark_level`, `bark_sound`, `bark_ring`.
 

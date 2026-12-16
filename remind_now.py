@@ -73,6 +73,5 @@ history_file.write_text(json.dumps(history, indent=2, ensure_ascii=False) + "\n"
 
 bark_alert.KEY = os.environ.get("BARK_KEY", "").strip()
 if bark_alert.KEY:
-    bark_alert.push("Post this TikTok now", f"{entry['title']}\nOpen the Buffer reminder to post it. "
-                    "Long-press here to copy the caption, or tap to open the video.",
-                    url=entry["video"], copy=caption)
+    bark_alert.push("⏰ Post this TikTok now", "This is just the alarm. To post, tap the BUFFER notification "
+                    f"(or open the Buffer app).\nVideo: {entry['title']}")

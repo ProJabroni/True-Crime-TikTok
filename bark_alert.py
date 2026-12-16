@@ -2,8 +2,8 @@
 """7pm Bark alert: ring the phone (Bark app) when tonight's TikTok is ready to post.
 
 Buffer's reminder is easy to miss, so at 7pm New York this sends a Bark push that rings for 30
-seconds and shows even in Focus mode. It names tonight's video; long-press it to copy the caption,
-tap it to open the video. At 8pm, if Buffer says tonight's post still isn't out, it rings once more.
+seconds and shows even in Focus mode. It's only the alarm: the posting is done from the Buffer
+notification (or the Buffer app). At 8pm, if Buffer says tonight's post still isn't out, it rings once more.
 
 GitHub's timer runs late, so GitHub starts this a few times each afternoon and a run waits until
 7pm. BARK_TEST=1 sends a test push right away. Needs the BARK_KEY secret (the key shown in the Bark
@@ -114,9 +114,9 @@ def main():
             state["alert"] = state["followup"] = True
             save(state)
             return
-        push("Time to post tonight's TikTok",
-             f"{post['title']}\nOpen the Buffer reminder to post it. Long-press here to copy the caption, "
-             "or tap to open the video.", url=post.get("video"), copy=post.get("caption"))
+        push("⏰ Time to post tonight's TikTok",
+             f"This is just the alarm. To post, tap the BUFFER notification (or open the Buffer app).\n"
+             f"Tonight: {post['title']}")
         state["alert"] = True
         save(state)
 
@@ -128,9 +128,8 @@ def main():
         status = buffer_status(post.get("buffer_post"))
         print(f"Buffer says tonight's post is: {status}")
         if status and status != "sent":
-            push("Tonight's TikTok isn't posted yet",
-                 f"{post['title']}\nOpen the Buffer reminder to post it.", url=post.get("video"),
-                 copy=post.get("caption"))
+            push("⏰ Tonight's TikTok isn't posted yet",
+                 f"To post, tap the BUFFER notification (or open the Buffer app).\nTonight: {post['title']}")
         state["followup"] = True
         save(state)
 
