@@ -1,4 +1,4 @@
-# TikTok video performance (from Buffer, updated 2026-12-16 02:32 UTC)
+# TikTok video performance (from Buffer, updated 2026-12-16 03:30 UTC)
 
 | Posted | Title | Length | Status | views | reactions | comments | shares | reach | engagementRate | averageTimeWatched | totalTimeWatched |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -8,18 +8,19 @@
 | 2026-12-11 | The Informant in the Backseat | 68.2s | error | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-10 | The Law That Saved Irmgard Swinka | 80.7s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
 | 2026-12-10 | The Mystery of Number Thirteen Miller's Court (Part 1) | 66.0s | error | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-10 | The Law That Saved Irmgard Swinka | 80.7s | error: [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade API credits do not raise this 15-minute limit, which lifts when its windo |  |  |  |  |  |  |  |  |
 | 2026-12-09 | The Peach Orchard Evidence (Part 1) | 68.9s | sent | 66 | 0 | 0 | 0 | 63 | 0 | 12.55 | 14.22 |
 | 2026-12-09 | Standstill at King Soopers (Part 1) | 72.0s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
 | 2026-12-08 | The Mystery Along Merritt Parkway | 75.3s | sent | 69 | 1 | 0 | 0 | 69 | 1.45 | 15.56 | 19.43 |
 | 2026-12-08 | Why were medical careers ending in tragedy? (Part 1) | 82.9s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
 | 2026-12-07 | How a mystic cult terrorized 1930s Sweden (Part 2) | 70.0s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
 | 2026-12-07 | The weapon that linked five homicides | 76.2s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
-| 2026-12-07 | How a mystic cult terrorized 1930s Sweden (Part 2) | 70.0s | scheduled |  |  |  |  |  |  |  |  |
-| 2026-12-07 | The weapon that linked five homicides | 76.2s | scheduled |  |  |  |  |  |  |  |  |
+| 2026-12-07 | How a mystic cult terrorized 1930s Sweden (Part 2) | 70.0s | error: [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade API credits do not raise this 15-minute limit, which lifts when its windo |  |  |  |  |  |  |  |  |
+| 2026-12-07 | The weapon that linked five homicides | 76.2s | error: [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade API credits do not raise this 15-minute limit, which lifts when its windo |  |  |  |  |  |  |  |  |
 | 2026-12-06 | The Green Bicycle Mystery (Part 1) | 74.4s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
 | 2026-12-06 | The Mystery of the Green Bicycle (Part 2) | 67.4s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
 | 2026-12-06 | The Secret Circle of Sala Sweden (Part 1) | 69.7s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
-| 2026-12-06 | The Secret Circle of Sala Sweden (Part 1) | 69.7s | scheduled |  |  |  |  |  |  |  |  |
+| 2026-12-06 | The Secret Circle of Sala Sweden (Part 1) | 69.7s | error: [{'message': 'Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade API credits do not raise this 15-minute limit, which lifts when its windo |  |  |  |  |  |  |  |  |
 | 2026-12-05 | A Multi State Investigation in 1984 | 70.8s | sent | 77 | 1 | 0 | 0 | 77 | 1.3 | 17.09 | 25.35 |
 | 2026-12-05 | The Ledger Evidence in Sutter County (Part 2) | 76.8s | error | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-05 | The Oregon Prison Director Mystery | 70.5s | error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}] |  |  |  |  |  |  |  |  |
