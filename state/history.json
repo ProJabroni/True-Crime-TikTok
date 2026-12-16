@@ -837,5 +837,17 @@
     "status": "queued in Buffer (7pm reminder)",
     "buffer_post": "6b20b01ede170f7913c72d8b",
     "due_at": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "The Law That Saved Irmgard Swinka",
+    "wikipedia": "https://en.wikipedia.org/wiki/Irmgard_Swinka",
+    "seconds": 80.7,
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-10-irmgard-swinka.mp4",
+    "ai_label": true,
+    "caption": "A newly enacted law changed her fate just days after her sentence. What do you think of this verdict?\n\n#truecrime #truecrimetok #coldcase #germany\n\nSource: Wikipedia, \"Irmgard Swinka\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (reminder, sent again now)",
+    "buffer_post": "6b22051d5737ad8644629711",
+    "due_at": "2026-12-16T03:29:25.000Z"
   }
 ]
