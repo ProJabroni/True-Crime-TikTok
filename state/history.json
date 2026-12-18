@@ -861,5 +861,18 @@
     "status": "queued in Buffer (reminder, sent again now)",
     "buffer_post": "6b2208deff6a6920646907f1",
     "due_at": "2026-12-16T03:45:24.000Z"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "The Mystery of the Duffel Bag Suspect (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Salvatore_Perrone",
+    "seconds": 76.9,
+    "part": 1,
+    "caption": "Part 1 of 2: Three shop owners were targeted in Brooklyn in 2012. What do you think led investigators to the suspect?\n\n#truecrime #truecrimetok #coldcase #brooklyn #investigation\n\nSource: Wikipedia, \"Salvatore Perrone\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-18-salvatore-perrone-part1.mp4",
+    "buffer_post": "6b258aefe7c97fdf6b2ecdd4",
+    "ai_label": true,
+    "due_at": "2026-12-20T00:00:00.000Z"
   }
 ]
