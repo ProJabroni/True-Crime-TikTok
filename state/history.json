@@ -874,5 +874,18 @@
     "buffer_post": "6b258aefe7c97fdf6b2ecdd4",
     "ai_label": true,
     "due_at": "2026-12-20T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Who is Salvatore Perrone (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Salvatore_Perrone",
+    "seconds": 102.7,
+    "part": 2,
+    "caption": "Part 2 of 2 (Part 1 is on my page): What do you think drove Salvatore Perrone to commit these crimes?\n\n#truecrime #truecrimetok #coldcase #brooklyn #unsolvedmotive\n\nSource: Wikipedia, \"Salvatore Perrone\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-19-salvatore-perrone-part2.mp4",
+    "buffer_post": "6b26d47b425e7504c45277e4",
+    "ai_label": true,
+    "due_at": "2026-12-21T00:00:00.000Z"
   }
 ]
