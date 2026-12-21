@@ -1,0 +1,67 @@
+{
+  "script": {
+    "skip": false,
+    "title": "Who attacked her?",
+    "setting": {
+      "country": "England",
+      "place": "Weston-super-Mare, Somerset",
+      "era": "1980s"
+    },
+    "characters": [
+      {
+        "tag": "[Victim]",
+        "look": "an older woman in her sixties with short grey hair, wearing a 1980s winter coat and walking shoes"
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "What happened to Helen Fleet?",
+        "shot": "place",
+        "image_prompt": "a wooded path in Weston-super-Mare"
+      },
+      {
+        "narration": "On the twenty-eighth of March, nineteen eighty-seven, in Weston-super-Mare, Somerset, England, sixty-six-year-old Helen Fleet was found deceased.",
+        "shot": "place",
+        "image_prompt": "a police car on Worlebury Hill Road"
+      },
+      {
+        "narration": "A task force of one hundred twenty officers launched an intensive investigation into the case.",
+        "shot": "police",
+        "image_prompt": "police officers in the woods"
+      },
+      {
+        "narration": "The police issued descriptions of three individuals they wished to interview and eliminate from their inquiries.",
+        "shot": "place",
+        "image_prompt": "a poster on a street in Weston-super-Mare"
+      },
+      {
+        "narration": "A crime reconstruction took place in an attempt to bring forward further leads.",
+        "shot": "place",
+        "image_prompt": "a woman walking dogs in the woods"
+      },
+      {
+        "narration": "The police received a call from a woman who claimed to live near the crime scene and suspected a relative of committing the crime.",
+        "shot": "place",
+        "image_prompt": "a phone on a table"
+      },
+      {
+        "narration": "The case remains unsolved, with numerous leads and tips investigated over the years.",
+        "shot": "subject",
+        "image_prompt": "[Victim] stands at a window, seen in profile, looking out at the street"
+      },
+      {
+        "narration": "In two thousand seventeen, on the thirtieth anniversary of the crime, Avon and Somerset Police made a new appeal for anyone with information to come forward.",
+        "shot": "place",
+        "image_prompt": "a police station in Weston-super-Mare"
+      }
+    ],
+    "caption": "Who do you think did it?",
+    "hashtags": [
+      "unsolved",
+      "coldcase",
+      "westonsupermare"
+    ]
+  },
+  "wikipedia_title": "Murder of Helen Fleet",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Murder_of_Helen_Fleet"
+}
