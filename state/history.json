@@ -937,5 +937,18 @@
     "buffer_post": "6b2c2ce808354b5a40a8fc7e",
     "ai_label": true,
     "due_at": "2026-12-25T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "A Tragic Secret in Battersea (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Murder_of_Alison_Shaughnessy",
+    "seconds": 75.7,
+    "part": 1,
+    "caption": "Part 1 of 2: A London newlywed loses her life in broad daylight, and detectives discover a hidden diary. Did she know her visitors?\n\n#truecrime #truecrimetok #coldcase #london #battersea #investigation\n\nSource: Wikipedia (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-24-murder-of-alison-shaughnessy-part1.mp4",
+    "buffer_post": "6b2d7f9d780f48bf2a81790f",
+    "ai_label": true,
+    "due_at": "2026-12-26T00:00:00.000Z"
   }
 ]

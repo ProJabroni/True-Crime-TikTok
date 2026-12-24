@@ -41,58 +41,47 @@ Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
 Looking for a case with a woman at the centre of it
-Looking in Category:Murder in France
-  314 unused articles
-Trying: Troadec family murders
-  not centred on a woman; saving it for another day
-Trying: Assassination of Jean Jaurès
-  not the right kind of case (Category:Paris in World War I), skipping
-Trying: 1985–86 Paris attacks
-  not the right kind of case (Category:Foreign relations during the Iran–Iraq War), skipping
-Trying: St. Bartholomew's Day massacre
-  not the right kind of case (Category:1572 conflicts), skipping
-Trying: Salah al-Din al-Bitar
-  not the right kind of case (Category:Terrorism deaths in France), skipping
-Trying: Shapour Bakhtiar
-  not the right kind of case (Category:French Army personnel of World War II), skipping
-Trying: Poncé Gaudissard
-  case involves sexual violence or child victims (Category:French people convicted of rape), skipping
-Trying: Iacob Heraclid
-  not the right kind of case (Category:Military leaders of the Italian Wars), skipping
-Looking in Category:Murder in Belgium
-  101 unused articles
-Trying: Murder of Joe Van Holsbeeck
-  case involves sexual violence or child victims (Category:Child murder in Belgium), skipping
-Trying: Brussels massacre
-  not a murder case, skipping
-Trying: 2016 Brussels bombings
-  not the right kind of case (Category:Islamic State terrorist incidents in 2016), skipping
-Trying: Murder of Sadia Sheikh
+Looking in Category:Murder in London
+  441 unused articles
+Trying: Murder of Alison Shaughnessy
   script written by gemini-3.8-flash
-  7 scenes, 122 words, first half is missing the place
+  8 scenes, 122 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  8 scenes, 121 words, first half is missing the place
   asking for a rewrite
   script written by gemini-3.8-flash
-  8 scenes, 127 words
-Making video: The Law Student's Final Visit Home (Murder of Sadia Sheikh)
-  pictures: place, subject, place, place, police, place, place, place
+  8 scenes, 128 words
+  long case: telling it in two parts
+  script written by gemini-3.8-flash
+  7 scenes, 138 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  7 scenes, 125 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  Gemini keeps timing out; using the backup script writer for the rest of this run
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  8 scenes, 171 words, avoid-words used: ['killed', 'murder'], first half is missing the place
+  asking for a rewrite
+Making video: A Tragic Secret in Battersea (Murder of Alison Shaughnessy)
+  pictures: place, place, subject, place, police, place, place, place
   picture 1/8 (place)
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
-  picture 2/8 (subject)
-  picture 3/8 (place)
+  picture should have no people but shows 1; making another
+  picture 2/8 (place)
+  picture 3/8 (subject)
   picture 4/8 (place)
-  picture has lettering on it (1 spots), making another
   picture 5/8 (police)
   picture has lettering on it (1 spots), making another
-  picture has lettering on it (2 spots), making another
-  picture has lettering on it (1 spots), making another
-  every try had some lettering; keeping the cleanest and painting it out
-  painted over 1 bits of lettering
+  someone in the picture is looking at the camera; making another
   picture 6/8 (place)
+  picture has lettering on it (1 spots), making another
   picture 7/8 (place)
   picture 8/8 (place)
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
   narrating
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
@@ -106,12 +95,12 @@ Making video: The Law Student's Final Visit Home (Murder of Sadia Sheikh)
   rendering scene 7/8
   rendering scene 8/8
   background music added
-Video ready: 65.2 seconds, 13.8 MB
+Video ready: 75.7 seconds, 16.3 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-23-murder-of-sadia-sheikh.mp4
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-24-murder-of-alison-shaughnessy-part1.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Thu Dec 24, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b2c2ce808354b5a40a8fc7e).
+Booking it for Fri Dec 25, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b2d7f9d780f48bf2a81790f).
