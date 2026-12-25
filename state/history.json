@@ -950,5 +950,18 @@
     "buffer_post": "6b2d7f9d780f48bf2a81790f",
     "ai_label": true,
     "due_at": "2026-12-26T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "The Overturned Verdict of Battersea (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Murder_of_Alison_Shaughnessy",
+    "seconds": 78.2,
+    "part": 2,
+    "caption": "Part 2 of 2 (Part 1 is on my page): The sensational case took an unexpected turn in court. Do you believe justice was served?\n\n#truecrime #truecrimetok #coldcase #london #nineties\n\nSource: Wikipedia (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-25-murder-of-alison-shaughnessy-part2.mp4",
+    "buffer_post": "6b2ecfd92b0a871074f54c26",
+    "ai_label": true,
+    "due_at": "2026-12-27T00:00:00.000Z"
   }
 ]
