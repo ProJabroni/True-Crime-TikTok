@@ -963,5 +963,17 @@
     "buffer_post": "6b2ecfd92b0a871074f54c26",
     "ai_label": true,
     "due_at": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "The Clue on Marsala Street",
+    "wikipedia": "https://en.wikipedia.org/wiki/Murder_of_Nada_Cella",
+    "seconds": 69.6,
+    "caption": "A single button left behind in an office took decades to explain. What do you think solved it?\n\n#truecrime #truecrimetok #coldcase #chiavari #italy\n\nSource: Wikipedia (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-26-murder-of-nada-cella.mp4",
+    "buffer_post": "6b3014073b7750b7ea201ae6",
+    "ai_label": true,
+    "due_at": "2026-12-28T00:00:00.000Z"
   }
 ]

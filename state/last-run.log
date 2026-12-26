@@ -40,22 +40,83 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Making Part 2 of Murder of Alison Shaughnessy
-Making video: The Overturned Verdict of Battersea (Murder of Alison Shaughnessy)
-  pictures: place, subject, police, place, place, place, place
+Looking in Category:Murder in France
+  248 unused articles
+Trying: 2018 Strasbourg attack
+  not the right kind of case (Category:2018 mass shootings in Europe), skipping
+Trying: Thomas Paine
+  not the right kind of case (Category:19th-century American male non-fiction writers), skipping
+Trying: Violette Nozière (murderer)
+  case involves sexual violence or child victims (Category:False allegations of sex crimes), skipping
+Trying: Death of Thomas Perotto
+  not the right kind of case (Category:Knife attacks in France), skipping
+Trying: 2026 Trappes and La Verrière shootings
+  not the right kind of case (Category:2026 mass shootings in Europe), skipping
+Trying: Michel Fourniret
+  case involves sexual violence or child victims (Category:French people convicted of child sexual abuse), skipping
+Trying: 1961 Paris massacre
+  not the right kind of case (Category:1961 in the Algerian War), skipping
+Trying: Charles-Henri Sanson
+  not a murder case, skipping
+Looking in Category:Murder in the Netherlands
+  95 unused articles
+Trying: Assassination of Pim Fortuyn
+  not the right kind of case (Category:Left-wing terrorism), skipping
+Trying: Munir Said Thalib
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  skipped by writer: The crime occurred in Singapore and Indonesia, and the legal proceedings took place in Indonesia, not the United States or Europe.
+Trying: Killing of Nicole van den Hurk
+  case involves sexual violence or child victims (Category:Child murder in the Netherlands), skipping
+Trying: Operation Identify Me
+  too short, skipping
+Trying: Siege of Maastricht (1579)
+  not the right kind of case (Category:1579 conflicts), skipping
+Trying: Mohammed Bouyeri
+  not the right kind of case (Category:Islamic terrorism in the Netherlands), skipping
+Trying: Theo van Gogh (film director)
+  not the right kind of case (Category:Assassinated television people), skipping
+Trying: Spanish Fury
+  not the right kind of case (Category:Campaigns of the Eighty Years' War), skipping
+Looking in Category:Murder in Italy
+  235 unused articles
+Trying: Murder of Chiara Poggi
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  skipped by writer: The case involves child pornography allegations and potential child victims.
+Trying: Murder of Tommaso Onofri
+  case involves sexual violence or child victims (Category:Child murder in Italy), skipping
+Trying: Matteo Messina Denaro
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  script written by gemini-3.8-flash
+  skipped by writer: The case involves the murder of a child, Giuseppe Di Matteo, for which Messina Denaro was convicted.
+Trying: Primavalle fire
+  not the right kind of case (Category:Communist terrorist incidents in Europe), skipping
+Trying: Simon of Trent
+  case involves sexual violence or child victims (Category:Child murder in Italy), skipping
+Trying: Vercelli psychiatric hospital massacre
+  not the right kind of case (Category:1945 mass shootings in Europe), skipping
+Trying: Murder of Nada Cella
+  script written by gemini-3.8-flash
+  7 scenes, 125 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  Gemini keeps timing out; using the backup script writer for the rest of this run
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  6 scenes, 101 words, avoid-words used: ['murder']
+  asking for a rewrite
+  script written by @cf/meta/llama-3.3-70b-instruct-fp8-fast
+  8 scenes, 146 words, avoid-words used: ['blood'], first half is missing the place
+  asking for a rewrite
+Making video: The Clue on Marsala Street (Murder of Nada Cella)
+  pictures: place, subject, place, place, place, place, place
   picture 1/7 (place)
   picture 2/7 (subject)
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (1 spots), making another
-  picture has lettering on it (2 spots), making another
-  every try had some lettering; keeping the cleanest and painting it out
-  painted over 1 bits of lettering
-  picture 3/7 (police)
-  picture has lettering on it (1 spots), making another
+  picture 3/7 (place)
   picture 4/7 (place)
   picture 5/7 (place)
   picture 6/7 (place)
-  picture has lettering on it (1 spots), making another
   picture 7/7 (place)
   narrating
   Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
@@ -68,14 +129,11 @@ Making video: The Overturned Verdict of Battersea (Murder of Alison Shaughnessy)
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 78.2 seconds, 15.3 MB
+Video ready: 69.6 seconds, 13.2 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
-  waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-25-murder-of-alison-shaughnessy-part2.mp4
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-26-murder-of-nada-cella.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Sat Dec 26, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b2ecfd92b0a871074f54c26).
+Booking it for Sun Dec 27, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b3014073b7750b7ea201ae6).
