@@ -975,5 +975,18 @@
     "buffer_post": "6b3014073b7750b7ea201ae6",
     "ai_label": true,
     "due_at": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Nurse Vanishes Six Hundred Miles Away (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Killing_of_Judy_Smith",
+    "seconds": 63.9,
+    "part": 1,
+    "caption": "Part 1 of 2: A nurse disappears from a Philadelphia hotel and is found 600 miles away in North Carolina. How did she get there?\n\n#truecrime #truecrimetok #coldcase #philadelphia\n\nSource: Wikipedia (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-27-killing-of-judy-smith-part1.mp4",
+    "buffer_post": "6b316705becfa9820198d07d",
+    "ai_label": true,
+    "due_at": "2026-12-29T00:00:00.000Z"
   }
 ]
