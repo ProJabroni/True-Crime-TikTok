@@ -988,5 +988,18 @@
     "buffer_post": "6b316705becfa9820198d07d",
     "ai_label": true,
     "due_at": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Who unalived Judy Smith? (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Killing_of_Judy_Smith",
+    "seconds": 77.6,
+    "part": 2,
+    "caption": "Part 2 of 2 (Part 1 is on my page): What do you think happened to Judy Smith?\n\n#truecrime #truecrimetok #coldcase #unsolvedmysteries #judysmith\n\nSource: Wikipedia (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-28-killing-of-judy-smith-part2.mp4",
+    "buffer_post": "6b32c555308dc3a0c64339d6",
+    "ai_label": true,
+    "due_at": "2026-12-30T00:00:00.000Z"
   }
 ]
