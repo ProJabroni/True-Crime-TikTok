@@ -1001,5 +1001,17 @@
     "buffer_post": "6b32c555308dc3a0c64339d6",
     "ai_label": true,
     "due_at": "2026-12-30T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Vanished in a Lit Alleyway",
+    "wikipedia": "https://en.wikipedia.org/wiki/Murder_of_Georgann_Hawkins",
+    "seconds": 61,
+    "caption": "The 1974 disappearance of Georgann Hawkins from her college campus remains officially unsolved. What do you think happened that night?\n\n#truecrime #truecrimetok #coldcase #seattle #1970s\n\nSource: Wikipedia (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-29-murder-of-georgann-hawkins.mp4",
+    "buffer_post": "6b33f326816c717eb739960e",
+    "ai_label": true,
+    "due_at": "2026-12-31T00:00:00.000Z"
   }
 ]
