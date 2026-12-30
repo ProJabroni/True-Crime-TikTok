@@ -1013,5 +1013,18 @@
     "buffer_post": "6b33f326816c717eb739960e",
     "ai_label": true,
     "due_at": "2026-12-31T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "The Subway Platform Mystery (Part 1)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sonia_Burgess",
+    "seconds": 65.8,
+    "part": 1,
+    "caption": "Part 1 of 2: A respected legal advocate stepped into a London tube station in 2010. What went wrong that evening?\n\n#truecrime #truecrimetok #coldcase #london #ukcrime #investigation\n\nSource: Wikipedia, \"Sonia Burgess\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-30-sonia-burgess-part1.mp4",
+    "buffer_post": "6b356968bb0f54f22d7ec8fd",
+    "ai_label": true,
+    "due_at": "2027-01-01T00:00:00.000Z"
   }
 ]

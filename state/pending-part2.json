@@ -1,0 +1,62 @@
+{
+  "script": {
+    "skip": false,
+    "title": "The Fatal Shove at King's Cross",
+    "setting": {
+      "country": "United Kingdom",
+      "place": "London",
+      "era": "2010"
+    },
+    "characters": [
+      {
+        "tag": "[Victim]",
+        "look": "a woman in her early sixties with short brown hair, wearing a dark wool coat and a neutral patterned scarf"
+      }
+    ],
+    "scenes": [
+      {
+        "narration": "What did surveillance cameras reveal about the sudden fall of Sonia Burgess?",
+        "shot": "place",
+        "image_prompt": "A mounted surveillance camera on a tiled London Underground tunnel wall overlooking an empty subway platform."
+      },
+      {
+        "narration": "On October twenty-fifth, two thousand ten, in London, England, sixty-three-year-old solicitor Sonia Burgess lost her life after falling from a subway platform.",
+        "shot": "place",
+        "image_prompt": "An empty London Underground platform at night with yellow safety tiles along the edge of the dark tracks."
+      },
+      {
+        "narration": "Burgess was revered nationwide for her boundless compassion, having dedicated decades to defending vulnerable refugees without wealth or status.",
+        "shot": "subject",
+        "image_prompt": "[Victim] stands in profile inside an old London office, looking pensively out a large rainy window."
+      },
+      {
+        "narration": "Transport police took thirty-four-year-old Senthooran Kanagasingham into custody after commuters detained the suspect on the crowded platform.",
+        "shot": "police",
+        "image_prompt": "A wide view of a subterranean train station concourse with several distant British police officers seen from behind."
+      },
+      {
+        "narration": "Station cameras confirmed the shove was intentional, while psychiatric evaluations revealed Kanagasingham suffered from severe schizophrenia.",
+        "shot": "place",
+        "image_prompt": "An empty consultation room in an old London building with a simple wooden table and two chairs."
+      },
+      {
+        "narration": "In December two thousand eleven, an Old Bailey court handed down a life sentence for manslaughter under diminished responsibility.",
+        "shot": "place",
+        "image_prompt": "An imposing, empty British courtroom with dark wood-paneled walls and vacant tiered wooden benches."
+      },
+      {
+        "narration": "In April two thousand thirteen, the offender was found deceased inside Belmarsh Prison, closing a case that profoundly shook the country.",
+        "shot": "place",
+        "image_prompt": "A quiet, historic London church interior with rows of empty wooden pews and warm light through stained glass."
+      }
+    ],
+    "caption": "A beloved British human rights lawyer was lost in an instant. Could this tragedy have been prevented?",
+    "hashtags": [
+      "london",
+      "truecrime",
+      "ukcrime"
+    ]
+  },
+  "wikipedia_title": "Sonia Burgess",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sonia_Burgess"
+}
