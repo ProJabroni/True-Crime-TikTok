@@ -1026,5 +1026,18 @@
     "buffer_post": "6b356968bb0f54f22d7ec8fd",
     "ai_label": true,
     "due_at": "2027-01-01T00:00:00.000Z"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "The Fatal Shove at King's Cross (Part 2)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sonia_Burgess",
+    "seconds": 74.5,
+    "part": 2,
+    "caption": "Part 2 of 2 (Part 1 is on my page): A beloved British human rights lawyer was lost in an instant. Could this tragedy have been prevented?\n\n#truecrime #truecrimetok #coldcase #london #ukcrime\n\nSource: Wikipedia, \"Sonia Burgess\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-31-sonia-burgess-part2.mp4",
+    "buffer_post": "6b3692fd5871fb99d5fc9843",
+    "ai_label": true,
+    "due_at": "2027-01-02T00:00:00.000Z"
   }
 ]
