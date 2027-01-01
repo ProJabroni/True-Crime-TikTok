@@ -1039,5 +1039,17 @@
     "buffer_post": "6b3692fd5871fb99d5fc9843",
     "ai_label": true,
     "due_at": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Tragedy on the Front Lawn",
+    "wikipedia": "https://en.wikipedia.org/wiki/JayDaYoungan",
+    "seconds": 66.4,
+    "caption": "A rising Louisiana musician was targeted on his front lawn in 2022. Will investigators find everyone involved?\n\n#truecrime #truecrimetok #coldcase #louisiana\n\nSource: Wikipedia, \"JayDaYoungan\" (CC BY-SA 4.0)",
+    "status": "queued in Buffer (7pm reminder)",
+    "video": "https://projabroni.github.io/True-Crime-TikTok/videos/2027-01-01-jaydayoungan.mp4",
+    "buffer_post": "6b37e9c85871fb99d58b6cbe",
+    "ai_label": true,
+    "due_at": "2027-01-03T00:00:00.000Z"
   }
 ]

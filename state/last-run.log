@@ -40,20 +40,53 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 Local voice and picture generators ready
 Bangers font ready
 ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
-Making Part 2 of Sonia Burgess
-Making video: The Fatal Shove at King's Cross (Sonia Burgess)
-  pictures: place, place, subject, police, place, place, place
+Looking in Category:Unsolved murders in the United States
+  539 unused articles
+Trying: Victor Kilian
+  too short, skipping
+Trying: Yosef Alon
+  not the right kind of case (Category:Israeli military personnel of the 1948 Arab–Israeli War), skipping
+Trying: Murder of Deanna Cremin
+  case involves sexual violence or child victims (Category:Child murder in Massachusetts), skipping
+Trying: Lynching of Olli Kinkkonen
+  not the right kind of case (Category:American anti–World War I activists), skipping
+Trying: JayDaYoungan
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  script written by gemini-3.6-flash
+  7 scenes, 116 words, first half is missing the place
+  asking for a rewrite
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash busy (503), retrying
+  Gemini gemini-3.8-flash did not answer (ReadTimeout); trying the next writer
+  Gemini gemini-3.6-flash busy (503), retrying
+  script written by gemini-3.6-flash
+  7 scenes, 129 words, first half is missing the place
+  asking for a rewrite
+  script written by gemini-3.8-flash
+  7 scenes, 125 words, first half is missing the place
+  asking for a rewrite
+Making video: Tragedy on the Front Lawn (JayDaYoungan)
+  pictures: place, subject, place, place, place, police, place
   picture 1/7 (place)
-  picture has lettering on it (2 spots), making another
-  picture 2/7 (place)
   picture has lettering on it (1 spots), making another
-  picture 3/7 (subject)
-  picture 4/7 (police)
+  picture has lettering on it (1 spots), making another
+  picture 2/7 (subject)
+  picture 3/7 (place)
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (1 spots), making another
+  picture 4/7 (place)
   picture 5/7 (place)
-  picture 6/7 (place)
+  picture has lettering on it (2 spots), making another
+  picture 6/7 (police)
+  picture has lettering on it (1 spots), making another
+  picture has lettering on it (2 spots), making another
+  picture has lettering on it (4 spots), making another
+  every try had some lettering; keeping the cleanest and painting it out
+  painted over 4 bits of lettering
+  painted over 1 bits of lettering
   picture 7/7 (place)
   narrating
-  Gemini voice (gemini-3.8-flash-tts) busy (429), waiting
   narration voice: gemini
   rendering scene 1/7
   rendering scene 2/7
@@ -63,12 +96,12 @@ Making video: The Fatal Shove at King's Cross (Sonia Burgess)
   rendering scene 6/7
   rendering scene 7/7
   background music added
-Video ready: 74.5 seconds, 15.6 MB
+Video ready: 66.4 seconds, 11.9 MB
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
   waiting for GitHub Pages (404)
-Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2026-12-31-sonia-burgess-part2.mp4
+Video is online: https://projabroni.github.io/True-Crime-TikTok/videos/2027-01-01-jaydayoungan.mp4
 Using Buffer TikTok channel: truecrimedaily001
-Booking it for Fri Jan 01, 07:00PM New York time.
-Queued in Buffer for TikTok (post 6b3692fd5871fb99d5fc9843).
+Booking it for Sat Jan 02, 07:00PM New York time.
+Queued in Buffer for TikTok (post 6b37e9c85871fb99d58b6cbe).
